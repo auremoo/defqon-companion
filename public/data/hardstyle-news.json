@@ -1,10 +1,17 @@
 {
-  "updatedAt": "2026-11-30T19:37:13.599Z",
+  "updatedAt": "2026-12-02T03:18:43.739Z",
   "articles": [
+    {
+      "title": "The Nasty Boyz - Angel is back on vinyl: pre-order now!",
+      "link": "https://hardstyle.com/en/news/the-nasty-boyz-angel-vinyl-preorder",
+      "image": "https://hardstyle.com/thumbs/1600x0/@0.5x0.5/gfx/Tomorrowland_179_Hardstyle_Masterz.png",
+      "date": "2026-12-01",
+      "category": "news,hardstyle"
+    },
     {
       "title": "Dominator unveils major upgrades for the 2027 edition",
       "link": "https://hardstyle.com/en/news/dominator-unveils-major-upgrades-for-the-2027-edition",
-      "image": "https://hardstyle.com/thumbs/1600x0/@0.5x0.5/gfx/news/dominator%2027/main.jpg",
+      "image": "https://hardstyle.com/thumbs/600x0/@0.5x0.5/gfx/news/dominator%2027/main.jpg",
       "date": "2026-11-23",
       "category": "news,hardcore"
     },
@@ -32,7 +39,7 @@
     {
       "title": "Lekkerfaces reaches level maximum with his new album ‘HYPER’",
       "link": "https://hardstyle.com/en/news/lekkerfaces-reaches-level-maximum-with-his-new-album-hyper",
-      "image": "https://hardstyle.com/thumbs/600x0/@0.5x0.5/gfx/news/hyper/260411-1842-REBiRTHFESTIVAL-KVDMPHOTOGRAPHY-04306-HR.jpg",
+      "image": null,
       "date": "2026-11-10",
       "category": "news,hardcore"
     },
@@ -63,13 +70,6 @@
       "image": null,
       "date": "2026-10-29",
       "category": "news,hardcore"
-    },
-    {
-      "title": "‘HARD’, the new documentary on Dutch television about the history of the harder styles",
-      "link": "https://hardstyle.com/en/news/hard-the-new-documentary-on-dutch-television-about-the-history-of-the-harder-styles",
-      "image": null,
-      "date": "2026-10-29",
-      "category": "news,hardstyle,hardcore"
     }
   ]
 }
