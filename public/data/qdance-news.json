@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-03T06:20:05.837Z",
+  "updatedAt": "2026-12-04T14:22:37.125Z",
   "videos": [
+    {
+      "id": "WW0GBuYDlro",
+      "title": "Q-dance Hardstyle Top 100 2026 | Live Broadcast",
+      "published": "2026-12-03T15:16:06+00:00",
+      "link": "https://www.youtube.com/watch?v=WW0GBuYDlro",
+      "thumbnail": "https://i.ytimg.com/vi/WW0GBuYDlro/mqdefault.jpg"
+    },
     {
       "id": "tuU2MM9hpqY",
       "title": "Some sets become instant classics. Relive the legendary opening of Defqon.1 2026 by D-Sturb.",
@@ -98,13 +105,6 @@
       "published": "2026-10-23T09:00:01+00:00",
       "link": "https://www.youtube.com/watch?v=ADpeHLa0Uqs",
       "thumbnail": "https://i.ytimg.com/vi/ADpeHLa0Uqs/mqdefault.jpg"
-    },
-    {
-      "id": "92D9X0gkfOg",
-      "title": "Join the RED Race🔥 Applications for Season 3 are now open! #defqon1 #redrace",
-      "published": "2026-10-22T12:00:07+00:00",
-      "link": "https://www.youtube.com/watch?v=92D9X0gkfOg",
-      "thumbnail": "https://i.ytimg.com/vi/92D9X0gkfOg/mqdefault.jpg"
     }
   ]
 }
