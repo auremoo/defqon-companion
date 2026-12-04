@@ -1,53 +1,69 @@
 {
-  "updatedAt": "2026-12-03T04:39:47.496Z",
+  "updatedAt": "2026-12-04T05:45:07.079Z",
   "releases": [
     {
-      "id": "ede60d73-9b67-4d1b-9455-900127ee03d1",
-      "title": "Colours (In My Life)",
-      "artist": "Valhalla",
-      "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/ede60d73-9b67-4d1b-9455-900127ee03d1/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/ede60d73-9b67-4d1b-9455-900127ee03d1/colours-in-my-life"
-    },
-    {
-      "id": "ab295f56-e36a-463e-9bf5-aa6239ff42e0",
-      "title": "The Masters",
-      "artist": "Revealer",
-      "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/ab295f56-e36a-463e-9bf5-aa6239ff42e0/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/ab295f56-e36a-463e-9bf5-aa6239ff42e0/the-masters"
-    },
-    {
-      "id": "c0dd4958-188d-4de9-84bc-2382a61f54fe",
-      "title": "BREAK IT",
-      "artist": "Unload",
-      "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/c0dd4958-188d-4de9-84bc-2382a61f54fe/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/c0dd4958-188d-4de9-84bc-2382a61f54fe/break-it"
-    },
-    {
-      "id": "ecd1968a-7935-4374-830c-66e5f720e67c",
-      "title": "SHADOW INTEGRATION",
-      "artist": "Genox",
-      "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/ecd1968a-7935-4374-830c-66e5f720e67c/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/ecd1968a-7935-4374-830c-66e5f720e67c/shadow-integration"
-    },
-    {
-      "id": "469c3948-940e-4b80-8040-5aea5bf7ae13",
-      "title": "FAKE SYSTEM",
-      "artist": "ANOLUXX",
-      "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/469c3948-940e-4b80-8040-5aea5bf7ae13/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/469c3948-940e-4b80-8040-5aea5bf7ae13/fake-system"
-    },
-    {
-      "id": "cdf0fe1c-2483-4ef9-a2cf-2a7294dd8d83",
-      "title": "My Stupid Heart",
-      "artist": "Garbie Project",
+      "id": "325c3501-c56a-45d3-bcc4-a238523bbcd7",
+      "title": "Same Old",
+      "artist": "Reductionz!",
       "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/cdf0fe1c-2483-4ef9-a2cf-2a7294dd8d83/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/cdf0fe1c-2483-4ef9-a2cf-2a7294dd8d83/my-stupid-heart"
+      "image": "https://hardstyle.com/track_image/325c3501-c56a-45d3-bcc4-a238523bbcd7/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/325c3501-c56a-45d3-bcc4-a238523bbcd7/same-old"
+    },
+    {
+      "id": "c41be8ed-4d29-449e-a55a-1a555674f4ac",
+      "title": "Anonim 3",
+      "artist": "DJ Konik",
+      "mix": "Remix 2027 Radio Edit",
+      "image": "https://hardstyle.com/track_image/c41be8ed-4d29-449e-a55a-1a555674f4ac/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/c41be8ed-4d29-449e-a55a-1a555674f4ac/anonim-3"
+    },
+    {
+      "id": "38cbd464-cc0c-425b-9bdf-954abddede27",
+      "title": "Anonim 3",
+      "artist": "DJ Konik",
+      "mix": "Remix 2027 Extended",
+      "image": "https://hardstyle.com/track_image/38cbd464-cc0c-425b-9bdf-954abddede27/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/38cbd464-cc0c-425b-9bdf-954abddede27/anonim-3"
+    },
+    {
+      "id": "0e9aaf70-33ca-40a2-b108-2a9c4b2338a1",
+      "title": "Milano",
+      "artist": "Devin Wild",
+      "mix": "Extended Mix",
+      "image": "https://hardstyle.com/track_image/0e9aaf70-33ca-40a2-b108-2a9c4b2338a1/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/0e9aaf70-33ca-40a2-b108-2a9c4b2338a1/milano"
+    },
+    {
+      "id": "8882d501-f751-4372-b07b-19ff1c138c11",
+      "title": "Follow Your Heart",
+      "artist": "JNW",
+      "mix": "Extended Mix",
+      "image": "https://hardstyle.com/track_image/8882d501-f751-4372-b07b-19ff1c138c11/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/8882d501-f751-4372-b07b-19ff1c138c11/follow-your-heart"
+    },
+    {
+      "id": "40d6c91f-745c-4a4e-8290-0394b89175f9",
+      "title": "Losing Gravity",
+      "artist": "Da Tweekaz",
+      "mix": "Extended Mix",
+      "image": "https://hardstyle.com/track_image/40d6c91f-745c-4a4e-8290-0394b89175f9/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/40d6c91f-745c-4a4e-8290-0394b89175f9/losing-gravity"
+    },
+    {
+      "id": "1f0cde96-1155-475b-a13b-5a851a4f726b",
+      "title": "THE LAST LIVE EP",
+      "artist": "Revelation",
+      "mix": "",
+      "image": "https://hardstyle.com/track_image/1f0cde96-1155-475b-a13b-5a851a4f726b/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/1f0cde96-1155-475b-a13b-5a851a4f726b"
+    },
+    {
+      "id": "a9936363-f357-4d56-a8cb-44a5b457ec7b",
+      "title": "An Artisan's Exhibition (Her Story)",
+      "artist": "D'Ort",
+      "mix": "",
+      "image": "https://hardstyle.com/track_image/a9936363-f357-4d56-a8cb-44a5b457ec7b/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/a9936363-f357-4d56-a8cb-44a5b457ec7b"
     },
     {
       "id": "efb1ce54-183b-4df5-bdfd-4217700180e5",
@@ -64,22 +80,6 @@
       "mix": "",
       "image": "https://hardstyle.com/track_image/114ba501-0c27-4e2d-940c-447f0849d252/250x250/335",
       "link": "https://hardstyle.com/en/tracks/114ba501-0c27-4e2d-940c-447f0849d252"
-    },
-    {
-      "id": "4ba08059-bfdd-49f6-8952-628147190cdc",
-      "title": "Resurrexion",
-      "artist": "Radical Redemption",
-      "mix": "",
-      "image": "https://hardstyle.com/track_image/4ba08059-bfdd-49f6-8952-628147190cdc/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/4ba08059-bfdd-49f6-8952-628147190cdc"
-    },
-    {
-      "id": "0aead5ec-2d9f-4329-8b17-0ab0271f9dba",
-      "title": "Resurrexion",
-      "artist": "Radical Redemption",
-      "mix": "",
-      "image": "https://hardstyle.com/track_image/0aead5ec-2d9f-4329-8b17-0ab0271f9dba/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/0aead5ec-2d9f-4329-8b17-0ab0271f9dba"
     }
   ]
 }
