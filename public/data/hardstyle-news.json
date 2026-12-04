@@ -1,10 +1,17 @@
 {
-  "updatedAt": "2026-12-03T08:01:17.162Z",
+  "updatedAt": "2026-12-04T15:12:42.376Z",
   "articles": [
+    {
+      "title": "Phuture Noize and B-Front release the first track of their new project: ‘Last December’",
+      "link": "https://hardstyle.com/en/news/phuture-noize-and-b-front-release-the-first-track-of-their-new-project-last-december",
+      "image": "https://hardstyle.com/thumbs/1600x0/@0.5x0.5/gfx/news/last%20december/Sin_t%C3%ADtulo2.png",
+      "date": "2026-12-03",
+      "category": "news,hardstyle"
+    },
     {
       "title": "The Nasty Boyz - Angel is back on vinyl: pre-order now!",
       "link": "https://hardstyle.com/en/news/the-nasty-boyz-angel-vinyl-preorder",
-      "image": "https://hardstyle.com/thumbs/1600x0/@0.5x0.5/gfx/Tomorrowland_179_Hardstyle_Masterz.png",
+      "image": "https://hardstyle.com/thumbs/600x0/@0.5x0.5/gfx/Tomorrowland_179_Hardstyle_Masterz.png",
       "date": "2026-12-01",
       "category": "news,hardstyle"
     },
@@ -32,7 +39,7 @@
     {
       "title": "Devin Wild releases his experimental EP ‘Serenity’",
       "link": "https://hardstyle.com/en/news/devin-wild-releases-his-experimental-ep-serenity",
-      "image": "https://hardstyle.com/thumbs/600x0/@0.5x0.5/gfx/news/serenity/501128136_4897605030464504_1395079275581685074_n.jpg",
+      "image": null,
       "date": "2026-11-11",
       "category": "news,hardstyle"
     },
@@ -63,13 +70,6 @@
       "image": null,
       "date": "2026-11-02",
       "category": "news,hardstyle,event"
-    },
-    {
-      "title": "Dr. Peacock gives Mecano’s ‘Hijo de la Luna’ a frenchcore twist",
-      "link": "https://hardstyle.com/en/news/dr-peacock-gives-mecanos-hijo-de-la-luna-a-frenchcore-twist",
-      "image": null,
-      "date": "2026-10-29",
-      "category": "news,hardcore"
     }
   ]
 }
