@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-07T16:42:07.548Z",
+  "updatedAt": "2026-12-08T16:17:09.195Z",
   "releases": [
+    {
+      "id": "6ab9bfc6-5ccb-4ae8-ac14-6a570336074a",
+      "title": "A Little Closer",
+      "artist": "Nandi Dj",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/6ab9bfc6-5ccb-4ae8-ac14-6a570336074a/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/6ab9bfc6-5ccb-4ae8-ac14-6a570336074a/a-little-closer"
+    },
+    {
+      "id": "8f2217e1-9bb8-47f0-ab89-7502242ed1f8",
+      "title": "A Little Closer",
+      "artist": "Nandi Dj",
+      "mix": "Radio Edit",
+      "image": "https://hardstyle.com/track_image/8f2217e1-9bb8-47f0-ab89-7502242ed1f8/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/8f2217e1-9bb8-47f0-ab89-7502242ed1f8/a-little-closer"
+    },
+    {
+      "id": "a7ac4995-e6b5-48e0-b709-4330fa11a16a",
+      "title": "Conjunction",
+      "artist": "Nostrum",
+      "mix": "Stormtrooper Mix",
+      "image": "https://hardstyle.com/track_image/a7ac4995-e6b5-48e0-b709-4330fa11a16a/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/a7ac4995-e6b5-48e0-b709-4330fa11a16a/conjunction"
+    },
+    {
+      "id": "98643188-cbbf-40c0-a7f5-1d25006d217c",
+      "title": "Conjunction",
+      "artist": "Nostrum",
+      "mix": "Nostrum Mix",
+      "image": "https://hardstyle.com/track_image/98643188-cbbf-40c0-a7f5-1d25006d217c/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/98643188-cbbf-40c0-a7f5-1d25006d217c/conjunction"
+    },
     {
       "id": "c2540294-68f6-4382-9a59-bcba1ef90847",
       "title": "Fix It",
@@ -16,38 +48,6 @@
       "mix": "Radio Edit",
       "image": "https://hardstyle.com/track_image/9f843096-8f1b-42d5-8f6a-bd4cb2e92a8b/250x250/335",
       "link": "https://hardstyle.com/en/tracks/9f843096-8f1b-42d5-8f6a-bd4cb2e92a8b/fix-it"
-    },
-    {
-      "id": "5ef8ad8a-36b2-44fd-8223-8feb91bfc07a",
-      "title": "Jazz 14",
-      "artist": "Kkursivom",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/5ef8ad8a-36b2-44fd-8223-8feb91bfc07a/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/5ef8ad8a-36b2-44fd-8223-8feb91bfc07a/jazz-14"
-    },
-    {
-      "id": "70df30f6-a7b1-4b5b-937f-b5c5c4ca9600",
-      "title": "R U REDDY",
-      "artist": "Vinylgroover",
-      "mix": "Vinylgroover Harder Faster Extended Mix",
-      "image": "https://hardstyle.com/track_image/70df30f6-a7b1-4b5b-937f-b5c5c4ca9600/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/70df30f6-a7b1-4b5b-937f-b5c5c4ca9600/r-u-reddy"
-    },
-    {
-      "id": "c9f1d0f2-8c33-4f73-89ab-216c5023c089",
-      "title": "Ethno",
-      "artist": "Mental Crush",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/c9f1d0f2-8c33-4f73-89ab-216c5023c089/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/c9f1d0f2-8c33-4f73-89ab-216c5023c089/ethno"
-    },
-    {
-      "id": "1cf950ae-b3f7-452d-903a-e41ad6d293cf",
-      "title": "Deal With The Devil",
-      "artist": "Mental Crush",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/1cf950ae-b3f7-452d-903a-e41ad6d293cf/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/1cf950ae-b3f7-452d-903a-e41ad6d293cf/deal-with-the-devil"
     },
     {
       "id": "fd8aaff0-1eb2-46ec-a8ba-05b073dea565",
