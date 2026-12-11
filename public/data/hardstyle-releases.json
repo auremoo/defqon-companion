@@ -1,53 +1,69 @@
 {
-  "updatedAt": "2026-12-10T20:37:31.707Z",
+  "updatedAt": "2026-12-11T21:43:44.574Z",
   "releases": [
     {
-      "id": "e9775b59-6ee2-46b5-b925-e0b569736bd8",
-      "title": "Fiyaaah! 2K26",
-      "artist": "Lekkerfaces",
+      "id": "6e7fc27c-3be8-48e9-a5cf-c88d1ab4fb04",
+      "title": "Psycho",
+      "artist": "Paul Elstak",
       "mix": "",
-      "image": "https://hardstyle.com/track_image/e9775b59-6ee2-46b5-b925-e0b569736bd8/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/e9775b59-6ee2-46b5-b925-e0b569736bd8/fiyaaah-2k26"
+      "image": "https://hardstyle.com/track_image/6e7fc27c-3be8-48e9-a5cf-c88d1ab4fb04/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/6e7fc27c-3be8-48e9-a5cf-c88d1ab4fb04/psycho"
     },
     {
-      "id": "6a628b40-9e43-4908-84b6-2ddf522dbe7c",
-      "title": "BUCKFAST",
-      "artist": "Kruelty",
-      "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/6a628b40-9e43-4908-84b6-2ddf522dbe7c/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/6a628b40-9e43-4908-84b6-2ddf522dbe7c/buckfast"
-    },
-    {
-      "id": "991c53dd-4a60-4aad-a6f6-4e2d0f738b6e",
-      "title": "Dit is Cryogenic",
-      "artist": "Cryogenic",
+      "id": "b2e385ba-7e4b-466a-84da-b15074cb2deb",
+      "title": "Diablo",
+      "artist": "Missy",
       "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/991c53dd-4a60-4aad-a6f6-4e2d0f738b6e/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/991c53dd-4a60-4aad-a6f6-4e2d0f738b6e/dit-is-cryogenic"
+      "image": "https://hardstyle.com/track_image/b2e385ba-7e4b-466a-84da-b15074cb2deb/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/b2e385ba-7e4b-466a-84da-b15074cb2deb/diablo"
     },
     {
-      "id": "b7111447-145f-4c24-a273-3170a62cd44e",
-      "title": "MEMORIES",
-      "artist": "Adjuzt",
+      "id": "d31f9fbe-4269-4ae2-acdf-582468b296ac",
+      "title": "Tactical Warfare",
+      "artist": "Screecher",
       "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/b7111447-145f-4c24-a273-3170a62cd44e/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/b7111447-145f-4c24-a273-3170a62cd44e/memories"
+      "image": "https://hardstyle.com/track_image/d31f9fbe-4269-4ae2-acdf-582468b296ac/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/d31f9fbe-4269-4ae2-acdf-582468b296ac/tactical-warfare"
     },
     {
-      "id": "52ff81ff-6fc9-482c-9945-8027cdd1b223",
-      "title": "FEEL LOVE",
-      "artist": "Luden",
-      "mix": "Pro Mix",
-      "image": "https://hardstyle.com/track_image/52ff81ff-6fc9-482c-9945-8027cdd1b223/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/52ff81ff-6fc9-482c-9945-8027cdd1b223/feel-love"
+      "id": "c8acff35-5723-4057-bc2f-57224b5bb7bb",
+      "title": "Fueled By Chaos",
+      "artist": "Screecher",
+      "mix": "Extended Mix",
+      "image": "https://hardstyle.com/track_image/c8acff35-5723-4057-bc2f-57224b5bb7bb/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/c8acff35-5723-4057-bc2f-57224b5bb7bb/fueled-by-chaos"
     },
     {
-      "id": "a9a7c790-b979-40c0-838c-c572c8ff963a",
-      "title": "Diamonds",
-      "artist": "FLEXX",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/a9a7c790-b979-40c0-838c-c572c8ff963a/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/a9a7c790-b979-40c0-838c-c572c8ff963a/diamonds"
+      "id": "9da2493f-572c-4d7a-a840-b89e25026ece",
+      "title": "Ghost Stories",
+      "artist": "Screecher",
+      "mix": "Extended Mix",
+      "image": "https://hardstyle.com/track_image/9da2493f-572c-4d7a-a840-b89e25026ece/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/9da2493f-572c-4d7a-a840-b89e25026ece/ghost-stories"
+    },
+    {
+      "id": "fff5d7b7-7f9f-4510-8a25-8168e6fe0c5f",
+      "title": "Transmission Locked",
+      "artist": "Screecher",
+      "mix": "Extended Mix",
+      "image": "https://hardstyle.com/track_image/fff5d7b7-7f9f-4510-8a25-8168e6fe0c5f/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/fff5d7b7-7f9f-4510-8a25-8168e6fe0c5f/transmission-locked"
+    },
+    {
+      "id": "a9240c49-380d-4689-ae84-d17c240a1c78",
+      "title": "AIMEUR & NEIRA WILL BE BACK",
+      "artist": "Various Artists",
+      "mix": "",
+      "image": "https://hardstyle.com/track_image/a9240c49-380d-4689-ae84-d17c240a1c78/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/a9240c49-380d-4689-ae84-d17c240a1c78"
+    },
+    {
+      "id": "fd60141f-3586-4c58-b5fe-e194d6af9802",
+      "title": "FRAGMENTS",
+      "artist": "Sanctuary",
+      "mix": "",
+      "image": "https://hardstyle.com/track_image/fd60141f-3586-4c58-b5fe-e194d6af9802/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/fd60141f-3586-4c58-b5fe-e194d6af9802"
     },
     {
       "id": "fc34788e-b111-4253-9a7a-e3225f5cc48c",
@@ -64,22 +80,6 @@
       "mix": "",
       "image": "https://hardstyle.com/track_image/fd8aaff0-1eb2-46ec-a8ba-05b073dea565/250x250/335",
       "link": "https://hardstyle.com/en/tracks/fd8aaff0-1eb2-46ec-a8ba-05b073dea565"
-    },
-    {
-      "id": "1f0cde96-1155-475b-a13b-5a851a4f726b",
-      "title": "THE LAST LIVE EP",
-      "artist": "Revelation",
-      "mix": "",
-      "image": "https://hardstyle.com/track_image/1f0cde96-1155-475b-a13b-5a851a4f726b/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/1f0cde96-1155-475b-a13b-5a851a4f726b"
-    },
-    {
-      "id": "a9936363-f357-4d56-a8cb-44a5b457ec7b",
-      "title": "An Artisan's Exhibition (Her Story)",
-      "artist": "D'Ort",
-      "mix": "",
-      "image": "https://hardstyle.com/track_image/a9936363-f357-4d56-a8cb-44a5b457ec7b/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/a9936363-f357-4d56-a8cb-44a5b457ec7b"
     }
   ]
 }
