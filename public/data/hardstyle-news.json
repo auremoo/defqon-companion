@@ -1,10 +1,17 @@
 {
-  "updatedAt": "2026-12-13T22:03:30.378Z",
+  "updatedAt": "2026-12-15T02:26:28.989Z",
   "articles": [
+    {
+      "title": "These are the most streamed hardstyle tracks of 2026 on Spotify",
+      "link": "https://hardstyle.com/en/news/these-are-the-most-streamed-hardstyle-tracks-of-2026-on-spotify",
+      "image": "https://hardstyle.com/thumbs/1600x0/@0.5x0.5/gfx/news/streams/857045123_948161978007769_6620607980822319727_n.jpg",
+      "date": "2026-12-14",
+      "category": "news,hardstyle"
+    },
     {
       "title": "10 moments and trends that shaped hardstyle in 2026",
       "link": "https://hardstyle.com/en/news/10-moments-and-trends-that-shaped-hardstyle-in-2026",
-      "image": "https://hardstyle.com/thumbs/1600x0/@0.5x0.5/gfx/news/10%20keys%202026/Cover.jpeg",
+      "image": "https://hardstyle.com/thumbs/600x0/@0.5x0.5/gfx/news/10%20keys%202026/Cover.jpeg",
       "date": "2026-12-06",
       "category": "news,hardstyle,hardcore"
     },
@@ -32,7 +39,7 @@
     {
       "title": "REBiRTH Festival 2027 reveals its massive line-up with over 300 artists",
       "link": "https://hardstyle.com/en/news/rebirth-festival-2027-reveals-its-massive-line-up-with-over-300-artists",
-      "image": "https://hardstyle.com/thumbs/600x0/@0.5x0.5/gfx/news/rebirth%202027/20260411_155644_REBiRTHFestival_BPA06337-ARW_BobbiePhotography_HR.jpg",
+      "image": null,
       "date": "2026-11-19",
       "category": "news,hardstyle"
     },
@@ -62,13 +69,6 @@
       "link": "https://hardstyle.com/en/news/15-years-of-gunz-for-hire-delivers-an-unforgettable-celebration-of-raw-hardstyle",
       "image": null,
       "date": "2026-11-09",
-      "category": "news,hardstyle,event"
-    },
-    {
-      "title": "This is the full line-up of APEX 2027: ‘True to the Sound’",
-      "link": "https://hardstyle.com/en/news/this-is-the-full-line-up-of-apex-2027-true-to-the-sound",
-      "image": null,
-      "date": "2026-11-03",
       "category": "news,hardstyle,event"
     }
   ]
