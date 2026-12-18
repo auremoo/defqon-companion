@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-17T12:26:45.112Z",
+  "updatedAt": "2026-12-18T12:01:19.270Z",
   "videos": [
+    {
+      "id": "sqs8vC9ZGUU",
+      "title": "Q-dance Hardstyle Top 100 | 2026",
+      "published": "2026-12-17T16:39:44+00:00",
+      "link": "https://www.youtube.com/watch?v=sqs8vC9ZGUU",
+      "thumbnail": "https://i.ytimg.com/vi/sqs8vC9ZGUU/mqdefault.jpg"
+    },
     {
       "id": "WW0GBuYDlro",
       "title": "Q-dance Hardstyle Top 100 2026 | Live Broadcast",
@@ -98,13 +105,6 @@
       "published": "2026-10-28T16:30:07+00:00",
       "link": "https://www.youtube.com/watch?v=h9MTHLIq0fQ",
       "thumbnail": "https://i.ytimg.com/vi/h9MTHLIq0fQ/mqdefault.jpg"
-    },
-    {
-      "id": "sHgsIr1gDLg",
-      "title": "Tomorrow at 13:00 CET, the Defqon.1 2027 Travel Sale kicks off.",
-      "published": "2026-10-28T10:00:06+00:00",
-      "link": "https://www.youtube.com/watch?v=sHgsIr1gDLg",
-      "thumbnail": "https://i.ytimg.com/vi/sHgsIr1gDLg/mqdefault.jpg"
     }
   ]
 }
