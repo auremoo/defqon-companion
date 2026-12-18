@@ -1,10 +1,17 @@
 {
-  "updatedAt": "2026-12-17T13:37:36.130Z",
+  "updatedAt": "2026-12-18T13:10:39.854Z",
   "articles": [
+    {
+      "title": "Masters of Hardcore unveils the full line-up for the 2027 edition: 'The Masterplan'",
+      "link": "https://hardstyle.com/en/news/masters-of-hardcore-unveils-the-full-line-up-for-the-2027-edition-the-masterplan",
+      "image": "https://hardstyle.com/thumbs/1600x0/@0.5x0.5/gfx/news/moh%2027%20lineup/661158027_1418022640366852_4289222876937772610_n.jpg",
+      "date": "2026-12-17",
+      "category": "news,hardcore"
+    },
     {
       "title": "These are the most streamed hardstyle tracks of 2026 on Spotify",
       "link": "https://hardstyle.com/en/news/these-are-the-most-streamed-hardstyle-tracks-of-2026-on-spotify",
-      "image": "https://hardstyle.com/thumbs/1600x0/@0.5x0.5/gfx/news/streams/857045123_948161978007769_6620607980822319727_n.jpg",
+      "image": "https://hardstyle.com/thumbs/600x0/@0.5x0.5/gfx/news/streams/857045123_948161978007769_6620607980822319727_n.jpg",
       "date": "2026-12-14",
       "category": "news,hardstyle"
     },
@@ -32,7 +39,7 @@
     {
       "title": "Dominator unveils major upgrades for the 2027 edition",
       "link": "https://hardstyle.com/en/news/dominator-unveils-major-upgrades-for-the-2027-edition",
-      "image": "https://hardstyle.com/thumbs/600x0/@0.5x0.5/gfx/news/dominator%2027/main.jpg",
+      "image": null,
       "date": "2026-11-23",
       "category": "news,hardcore"
     },
@@ -63,13 +70,6 @@
       "image": null,
       "date": "2026-11-10",
       "category": "news,hardcore"
-    },
-    {
-      "title": "15 Years of Gunz For Hire delivers an unforgettable celebration of raw hardstyle",
-      "link": "https://hardstyle.com/en/news/15-years-of-gunz-for-hire-delivers-an-unforgettable-celebration-of-raw-hardstyle",
-      "image": null,
-      "date": "2026-11-09",
-      "category": "news,hardstyle,event"
     }
   ]
 }
