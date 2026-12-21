@@ -1,53 +1,61 @@
 {
-  "updatedAt": "2026-12-20T10:36:47.887Z",
+  "updatedAt": "2026-12-21T12:40:17.795Z",
   "releases": [
     {
-      "id": "a0ee59cd-e89e-4150-8ceb-86e3fa648910",
-      "title": "Caroline",
-      "artist": "DTAH",
+      "id": "d611373a-6cc2-42e5-bcea-fca9361e90a5",
+      "title": "Acid Energy",
+      "artist": "David Navas",
       "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/a0ee59cd-e89e-4150-8ceb-86e3fa648910/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/a0ee59cd-e89e-4150-8ceb-86e3fa648910/caroline"
+      "image": "https://hardstyle.com/track_image/d611373a-6cc2-42e5-bcea-fca9361e90a5/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/d611373a-6cc2-42e5-bcea-fca9361e90a5/acid-energy"
     },
     {
-      "id": "8330e96a-c9f4-488c-bee4-6b2b796c51be",
-      "title": "Before The Goodbye",
-      "artist": "DTAH",
+      "id": "76fbff09-ddfb-40ed-9c6f-4380eb0e7083",
+      "title": "Spin Around",
+      "artist": "DJ Paul Blast",
       "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/8330e96a-c9f4-488c-bee4-6b2b796c51be/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/8330e96a-c9f4-488c-bee4-6b2b796c51be/before-the-goodbye"
+      "image": "https://hardstyle.com/track_image/76fbff09-ddfb-40ed-9c6f-4380eb0e7083/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/76fbff09-ddfb-40ed-9c6f-4380eb0e7083/spin-around"
     },
     {
-      "id": "27c9f738-46aa-4be6-a52d-4e8d174725c5",
-      "title": "Requiem",
-      "artist": "DTAH",
+      "id": "49a8aff2-00ea-4d40-ad69-05b006183a16",
+      "title": "From The Ashes",
+      "artist": "Custo Lopez",
       "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/27c9f738-46aa-4be6-a52d-4e8d174725c5/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/27c9f738-46aa-4be6-a52d-4e8d174725c5/requiem"
+      "image": "https://hardstyle.com/track_image/49a8aff2-00ea-4d40-ad69-05b006183a16/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/49a8aff2-00ea-4d40-ad69-05b006183a16/from-the-ashes"
     },
     {
-      "id": "43d9388a-366b-4f00-b241-92c6f3ad8035",
-      "title": "Love Wins",
-      "artist": "DTAH",
+      "id": "47773237-b9be-4b03-8102-b72ca51ea3a2",
+      "title": "So Hard To Believe",
+      "artist": "Fresh Dom",
       "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/43d9388a-366b-4f00-b241-92c6f3ad8035/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/43d9388a-366b-4f00-b241-92c6f3ad8035/love-wins"
+      "image": "https://hardstyle.com/track_image/47773237-b9be-4b03-8102-b72ca51ea3a2/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/47773237-b9be-4b03-8102-b72ca51ea3a2/so-hard-to-believe"
     },
     {
-      "id": "692b271a-ee49-47a4-88f7-b191581b6321",
-      "title": "I Got Stoned And I Missed It",
-      "artist": "DTAH",
+      "id": "17d7c537-1239-45fe-b8dd-66d4024dc860",
+      "title": "Monsoon",
+      "artist": "Fran Deliro",
       "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/692b271a-ee49-47a4-88f7-b191581b6321/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/692b271a-ee49-47a4-88f7-b191581b6321/i-got-stoned-and-i-missed-it"
+      "image": "https://hardstyle.com/track_image/17d7c537-1239-45fe-b8dd-66d4024dc860/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/17d7c537-1239-45fe-b8dd-66d4024dc860/monsoon"
     },
     {
-      "id": "5fc95f34-5da4-4980-a166-c9a87d1f5723",
-      "title": "Heaven & Earth",
-      "artist": "DTAH",
+      "id": "9e8f7aa3-1e98-4500-b65b-2d83c1e717a7",
+      "title": "Now Here",
+      "artist": "Dj Neo",
       "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/5fc95f34-5da4-4980-a166-c9a87d1f5723/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/5fc95f34-5da4-4980-a166-c9a87d1f5723/heaven-earth"
+      "image": "https://hardstyle.com/track_image/9e8f7aa3-1e98-4500-b65b-2d83c1e717a7/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/9e8f7aa3-1e98-4500-b65b-2d83c1e717a7/now-here"
+    },
+    {
+      "id": "d60630ab-3f6c-477d-bd3b-92188fd7099a",
+      "title": "TYRRANT presents TOOLBOX - BEST OF 2026",
+      "artist": "Various Artists",
+      "mix": "",
+      "image": "https://hardstyle.com/track_image/d60630ab-3f6c-477d-bd3b-92188fd7099a/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/d60630ab-3f6c-477d-bd3b-92188fd7099a"
     },
     {
       "id": "04228537-7491-4421-a658-3b736c40ce7e",
@@ -72,14 +80,6 @@
       "mix": "",
       "image": "https://hardstyle.com/track_image/5f6fe10d-2496-40c4-8fe3-48b2020f2cc4/250x250/335",
       "link": "https://hardstyle.com/en/tracks/5f6fe10d-2496-40c4-8fe3-48b2020f2cc4"
-    },
-    {
-      "id": "1069f054-d485-4331-a553-4c6a5c7275c9",
-      "title": "REVENGE OF THE NERDS",
-      "artist": "Dr Donk",
-      "mix": "",
-      "image": "https://hardstyle.com/track_image/1069f054-d485-4331-a553-4c6a5c7275c9/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/1069f054-d485-4331-a553-4c6a5c7275c9"
     }
   ]
 }
