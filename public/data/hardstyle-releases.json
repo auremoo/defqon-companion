@@ -1,53 +1,53 @@
 {
-  "updatedAt": "2026-12-21T12:40:17.795Z",
+  "updatedAt": "2026-12-22T12:26:22.893Z",
   "releases": [
     {
-      "id": "d611373a-6cc2-42e5-bcea-fca9361e90a5",
-      "title": "Acid Energy",
+      "id": "c9beea2f-ff47-4264-aa0a-71d0eb59c902",
+      "title": "Massive Bass (Flinke Herrie Remix)",
+      "artist": "The Dark Horror",
+      "mix": "Extended Mix",
+      "image": "https://hardstyle.com/track_image/c9beea2f-ff47-4264-aa0a-71d0eb59c902/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/c9beea2f-ff47-4264-aa0a-71d0eb59c902/massive-bass-flinke-herrie-remix"
+    },
+    {
+      "id": "ad64c80d-fb80-4a5d-998a-bd079148e580",
+      "title": "In The Middle Of The Night",
+      "artist": "Miss Tempo",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/ad64c80d-fb80-4a5d-998a-bd079148e580/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/ad64c80d-fb80-4a5d-998a-bd079148e580/in-the-middle-of-the-night"
+    },
+    {
+      "id": "83863d18-c1d5-4436-b044-8756490d3e07",
+      "title": "Promises",
+      "artist": "Avi8",
+      "mix": "Extended Mix",
+      "image": "https://hardstyle.com/track_image/83863d18-c1d5-4436-b044-8756490d3e07/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/83863d18-c1d5-4436-b044-8756490d3e07/promises"
+    },
+    {
+      "id": "2f03fbcb-bb1c-4385-87f9-5a8a8caf5001",
+      "title": "Where The Light Begins",
       "artist": "David Navas",
       "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/d611373a-6cc2-42e5-bcea-fca9361e90a5/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/d611373a-6cc2-42e5-bcea-fca9361e90a5/acid-energy"
+      "image": "https://hardstyle.com/track_image/2f03fbcb-bb1c-4385-87f9-5a8a8caf5001/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/2f03fbcb-bb1c-4385-87f9-5a8a8caf5001/where-the-light-begins"
     },
     {
-      "id": "76fbff09-ddfb-40ed-9c6f-4380eb0e7083",
-      "title": "Spin Around",
-      "artist": "DJ Paul Blast",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/76fbff09-ddfb-40ed-9c6f-4380eb0e7083/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/76fbff09-ddfb-40ed-9c6f-4380eb0e7083/spin-around"
+      "id": "96b952ee-6387-46a2-9518-947a485df64a",
+      "title": "Dopamine",
+      "artist": "Ketamakina",
+      "mix": "Original Radio Edit",
+      "image": "https://hardstyle.com/track_image/96b952ee-6387-46a2-9518-947a485df64a/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/96b952ee-6387-46a2-9518-947a485df64a/dopamine"
     },
     {
-      "id": "49a8aff2-00ea-4d40-ad69-05b006183a16",
-      "title": "From The Ashes",
-      "artist": "Custo Lopez",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/49a8aff2-00ea-4d40-ad69-05b006183a16/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/49a8aff2-00ea-4d40-ad69-05b006183a16/from-the-ashes"
-    },
-    {
-      "id": "47773237-b9be-4b03-8102-b72ca51ea3a2",
-      "title": "So Hard To Believe",
-      "artist": "Fresh Dom",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/47773237-b9be-4b03-8102-b72ca51ea3a2/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/47773237-b9be-4b03-8102-b72ca51ea3a2/so-hard-to-believe"
-    },
-    {
-      "id": "17d7c537-1239-45fe-b8dd-66d4024dc860",
-      "title": "Monsoon",
-      "artist": "Fran Deliro",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/17d7c537-1239-45fe-b8dd-66d4024dc860/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/17d7c537-1239-45fe-b8dd-66d4024dc860/monsoon"
-    },
-    {
-      "id": "9e8f7aa3-1e98-4500-b65b-2d83c1e717a7",
-      "title": "Now Here",
-      "artist": "Dj Neo",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/9e8f7aa3-1e98-4500-b65b-2d83c1e717a7/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/9e8f7aa3-1e98-4500-b65b-2d83c1e717a7/now-here"
+      "id": "aff6988b-6085-4378-bed4-3280195e28c5",
+      "title": "Dopamine",
+      "artist": "Ketamakina",
+      "mix": "Extended Mix",
+      "image": "https://hardstyle.com/track_image/aff6988b-6085-4378-bed4-3280195e28c5/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/aff6988b-6085-4378-bed4-3280195e28c5/dopamine"
     },
     {
       "id": "d60630ab-3f6c-477d-bd3b-92188fd7099a",
@@ -56,6 +56,14 @@
       "mix": "",
       "image": "https://hardstyle.com/track_image/d60630ab-3f6c-477d-bd3b-92188fd7099a/250x250/335",
       "link": "https://hardstyle.com/en/tracks/d60630ab-3f6c-477d-bd3b-92188fd7099a"
+    },
+    {
+      "id": "73c01b30-a25f-4b24-abe4-28cff23acebe",
+      "title": "Destroy Conformity",
+      "artist": "Unexist",
+      "mix": "",
+      "image": "https://hardstyle.com/track_image/73c01b30-a25f-4b24-abe4-28cff23acebe/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/73c01b30-a25f-4b24-abe4-28cff23acebe"
     },
     {
       "id": "04228537-7491-4421-a658-3b736c40ce7e",
@@ -72,14 +80,6 @@
       "mix": "",
       "image": "https://hardstyle.com/track_image/507ecc8d-46f0-49f0-ad6d-5ef851c433d9/250x250/335",
       "link": "https://hardstyle.com/en/tracks/507ecc8d-46f0-49f0-ad6d-5ef851c433d9"
-    },
-    {
-      "id": "5f6fe10d-2496-40c4-8fe3-48b2020f2cc4",
-      "title": "Post Hard House",
-      "artist": "Various Artists",
-      "mix": "",
-      "image": "https://hardstyle.com/track_image/5f6fe10d-2496-40c4-8fe3-48b2020f2cc4/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/5f6fe10d-2496-40c4-8fe3-48b2020f2cc4"
     }
   ]
 }
