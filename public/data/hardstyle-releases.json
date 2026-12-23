@@ -1,53 +1,61 @@
 {
-  "updatedAt": "2026-12-22T12:26:22.893Z",
+  "updatedAt": "2026-12-23T12:00:33.574Z",
   "releases": [
     {
-      "id": "c9beea2f-ff47-4264-aa0a-71d0eb59c902",
-      "title": "Massive Bass (Flinke Herrie Remix)",
-      "artist": "The Dark Horror",
+      "id": "6ac22110-5387-4518-ab23-aedceca53941",
+      "title": "Falling",
+      "artist": "Obsys",
       "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/c9beea2f-ff47-4264-aa0a-71d0eb59c902/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/c9beea2f-ff47-4264-aa0a-71d0eb59c902/massive-bass-flinke-herrie-remix"
+      "image": "https://hardstyle.com/track_image/6ac22110-5387-4518-ab23-aedceca53941/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/6ac22110-5387-4518-ab23-aedceca53941/falling"
     },
     {
-      "id": "ad64c80d-fb80-4a5d-998a-bd079148e580",
-      "title": "In The Middle Of The Night",
-      "artist": "Miss Tempo",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/ad64c80d-fb80-4a5d-998a-bd079148e580/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/ad64c80d-fb80-4a5d-998a-bd079148e580/in-the-middle-of-the-night"
+      "id": "6186be74-d8dc-440a-8b4e-112453ba5102",
+      "title": "Fall Again",
+      "artist": "Roky",
+      "mix": "Buzzed Remix",
+      "image": "https://hardstyle.com/track_image/6186be74-d8dc-440a-8b4e-112453ba5102/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/6186be74-d8dc-440a-8b4e-112453ba5102/fall-again"
     },
     {
-      "id": "83863d18-c1d5-4436-b044-8756490d3e07",
-      "title": "Promises",
-      "artist": "Avi8",
-      "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/83863d18-c1d5-4436-b044-8756490d3e07/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/83863d18-c1d5-4436-b044-8756490d3e07/promises"
+      "id": "1f1382ce-2d31-49da-abbd-d07249714f3c",
+      "title": "Inferno Rush",
+      "artist": "Samynator",
+      "mix": "Live Edit",
+      "image": "https://hardstyle.com/track_image/1f1382ce-2d31-49da-abbd-d07249714f3c/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/1f1382ce-2d31-49da-abbd-d07249714f3c/inferno-rush"
     },
     {
-      "id": "2f03fbcb-bb1c-4385-87f9-5a8a8caf5001",
-      "title": "Where The Light Begins",
-      "artist": "David Navas",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/2f03fbcb-bb1c-4385-87f9-5a8a8caf5001/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/2f03fbcb-bb1c-4385-87f9-5a8a8caf5001/where-the-light-begins"
+      "id": "463a56a1-685a-46d5-9d3f-ecf0255b0ef0",
+      "title": "Inferno Rush",
+      "artist": "Samynator",
+      "mix": "",
+      "image": "https://hardstyle.com/track_image/463a56a1-685a-46d5-9d3f-ecf0255b0ef0/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/463a56a1-685a-46d5-9d3f-ecf0255b0ef0/inferno-rush"
     },
     {
-      "id": "96b952ee-6387-46a2-9518-947a485df64a",
-      "title": "Dopamine",
-      "artist": "Ketamakina",
-      "mix": "Original Radio Edit",
-      "image": "https://hardstyle.com/track_image/96b952ee-6387-46a2-9518-947a485df64a/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/96b952ee-6387-46a2-9518-947a485df64a/dopamine"
+      "id": "ab590046-aa4b-431a-95a3-566c9b8a8447",
+      "title": "Voltage Bounce",
+      "artist": "Samynator",
+      "mix": "Live Edit",
+      "image": "https://hardstyle.com/track_image/ab590046-aa4b-431a-95a3-566c9b8a8447/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/ab590046-aa4b-431a-95a3-566c9b8a8447/voltage-bounce"
     },
     {
-      "id": "aff6988b-6085-4378-bed4-3280195e28c5",
-      "title": "Dopamine",
-      "artist": "Ketamakina",
-      "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/aff6988b-6085-4378-bed4-3280195e28c5/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/aff6988b-6085-4378-bed4-3280195e28c5/dopamine"
+      "id": "261cbf8c-c72e-4573-a6c4-d4f601826dd7",
+      "title": "Voltage Bounce",
+      "artist": "Samynator",
+      "mix": "Live Edit",
+      "image": "https://hardstyle.com/track_image/261cbf8c-c72e-4573-a6c4-d4f601826dd7/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/261cbf8c-c72e-4573-a6c4-d4f601826dd7/voltage-bounce"
+    },
+    {
+      "id": "fd5146f3-0195-412d-9692-2b0664dd1693",
+      "title": "Mutation Intro EP",
+      "artist": "Samynator",
+      "mix": "",
+      "image": "https://hardstyle.com/track_image/fd5146f3-0195-412d-9692-2b0664dd1693/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/fd5146f3-0195-412d-9692-2b0664dd1693"
     },
     {
       "id": "d60630ab-3f6c-477d-bd3b-92188fd7099a",
@@ -72,14 +80,6 @@
       "mix": "",
       "image": "https://hardstyle.com/track_image/04228537-7491-4421-a658-3b736c40ce7e/250x250/335",
       "link": "https://hardstyle.com/en/tracks/04228537-7491-4421-a658-3b736c40ce7e"
-    },
-    {
-      "id": "507ecc8d-46f0-49f0-ad6d-5ef851c433d9",
-      "title": "X'PLOSION",
-      "artist": "Reflexx",
-      "mix": "",
-      "image": "https://hardstyle.com/track_image/507ecc8d-46f0-49f0-ad6d-5ef851c433d9/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/507ecc8d-46f0-49f0-ad6d-5ef851c433d9"
     }
   ]
 }
