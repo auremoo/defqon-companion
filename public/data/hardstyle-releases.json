@@ -1,53 +1,61 @@
 {
-  "updatedAt": "2026-12-23T12:00:33.574Z",
+  "updatedAt": "2026-12-24T12:09:33.705Z",
   "releases": [
     {
-      "id": "6ac22110-5387-4518-ab23-aedceca53941",
-      "title": "Falling",
-      "artist": "Obsys",
+      "id": "e2cc2240-6b58-466d-9f21-7b311e414c9f",
+      "title": "Game Over",
+      "artist": "Blitz",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/e2cc2240-6b58-466d-9f21-7b311e414c9f/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/e2cc2240-6b58-466d-9f21-7b311e414c9f/game-over"
+    },
+    {
+      "id": "ac0b7ce1-8525-4fab-955e-66d151fdc918",
+      "title": "RUN THAT BACK",
+      "artist": "T.M.O.",
       "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/6ac22110-5387-4518-ab23-aedceca53941/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/6ac22110-5387-4518-ab23-aedceca53941/falling"
+      "image": "https://hardstyle.com/track_image/ac0b7ce1-8525-4fab-955e-66d151fdc918/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/ac0b7ce1-8525-4fab-955e-66d151fdc918/run-that-back"
     },
     {
-      "id": "6186be74-d8dc-440a-8b4e-112453ba5102",
-      "title": "Fall Again",
-      "artist": "Roky",
-      "mix": "Buzzed Remix",
-      "image": "https://hardstyle.com/track_image/6186be74-d8dc-440a-8b4e-112453ba5102/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/6186be74-d8dc-440a-8b4e-112453ba5102/fall-again"
+      "id": "759b2db0-f07f-40e9-87e6-b70f38af9fd1",
+      "title": "ACID BALADE REMIX 2026",
+      "artist": "Complex",
+      "mix": "Extended Mix",
+      "image": "https://hardstyle.com/track_image/759b2db0-f07f-40e9-87e6-b70f38af9fd1/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/759b2db0-f07f-40e9-87e6-b70f38af9fd1/acid-balade-remix-2026"
     },
     {
-      "id": "1f1382ce-2d31-49da-abbd-d07249714f3c",
-      "title": "Inferno Rush",
-      "artist": "Samynator",
-      "mix": "Live Edit",
-      "image": "https://hardstyle.com/track_image/1f1382ce-2d31-49da-abbd-d07249714f3c/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/1f1382ce-2d31-49da-abbd-d07249714f3c/inferno-rush"
+      "id": "313965f8-ee70-4790-8176-e9af0336b67b",
+      "title": "agony",
+      "artist": "exspesless",
+      "mix": "Extended Mix",
+      "image": "https://hardstyle.com/track_image/313965f8-ee70-4790-8176-e9af0336b67b/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/313965f8-ee70-4790-8176-e9af0336b67b/agony"
     },
     {
-      "id": "463a56a1-685a-46d5-9d3f-ecf0255b0ef0",
-      "title": "Inferno Rush",
-      "artist": "Samynator",
+      "id": "1e4e6fdf-b5bf-4f82-9f7b-74a435076923",
+      "title": "Visualized Curses",
+      "artist": "ATEBOI",
+      "mix": "Kamikaze Remix",
+      "image": "https://hardstyle.com/track_image/1e4e6fdf-b5bf-4f82-9f7b-74a435076923/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/1e4e6fdf-b5bf-4f82-9f7b-74a435076923/visualized-curses"
+    },
+    {
+      "id": "e59374c6-9f2c-4074-918b-bcbd98a0d42a",
+      "title": "The 8th Realm",
+      "artist": "ATEBOI",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/e59374c6-9f2c-4074-918b-bcbd98a0d42a/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/e59374c6-9f2c-4074-918b-bcbd98a0d42a/the-8th-realm"
+    },
+    {
+      "id": "c5cf52a0-cbf5-4451-be4f-9814ac9966a6",
+      "title": "C58 Golden Bases Compilation",
+      "artist": "Various Artists",
       "mix": "",
-      "image": "https://hardstyle.com/track_image/463a56a1-685a-46d5-9d3f-ecf0255b0ef0/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/463a56a1-685a-46d5-9d3f-ecf0255b0ef0/inferno-rush"
-    },
-    {
-      "id": "ab590046-aa4b-431a-95a3-566c9b8a8447",
-      "title": "Voltage Bounce",
-      "artist": "Samynator",
-      "mix": "Live Edit",
-      "image": "https://hardstyle.com/track_image/ab590046-aa4b-431a-95a3-566c9b8a8447/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/ab590046-aa4b-431a-95a3-566c9b8a8447/voltage-bounce"
-    },
-    {
-      "id": "261cbf8c-c72e-4573-a6c4-d4f601826dd7",
-      "title": "Voltage Bounce",
-      "artist": "Samynator",
-      "mix": "Live Edit",
-      "image": "https://hardstyle.com/track_image/261cbf8c-c72e-4573-a6c4-d4f601826dd7/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/261cbf8c-c72e-4573-a6c4-d4f601826dd7/voltage-bounce"
+      "image": "https://hardstyle.com/track_image/c5cf52a0-cbf5-4451-be4f-9814ac9966a6/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/c5cf52a0-cbf5-4451-be4f-9814ac9966a6"
     },
     {
       "id": "fd5146f3-0195-412d-9692-2b0664dd1693",
@@ -72,14 +80,6 @@
       "mix": "",
       "image": "https://hardstyle.com/track_image/73c01b30-a25f-4b24-abe4-28cff23acebe/250x250/335",
       "link": "https://hardstyle.com/en/tracks/73c01b30-a25f-4b24-abe4-28cff23acebe"
-    },
-    {
-      "id": "04228537-7491-4421-a658-3b736c40ce7e",
-      "title": "THE_PROTOCOL MINI ALBUM",
-      "artist": "Vasto",
-      "mix": "",
-      "image": "https://hardstyle.com/track_image/04228537-7491-4421-a658-3b736c40ce7e/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/04228537-7491-4421-a658-3b736c40ce7e"
     }
   ]
 }
