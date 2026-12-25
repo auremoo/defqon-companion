@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-24T13:17:59.681Z",
+  "updatedAt": "2026-12-25T13:07:11.658Z",
   "videos": [
+    {
+      "id": "W0fDaP9GCe4",
+      "title": "Standing still was never an option. This was AniMe at Defqon.1 2026! Relive her set now.",
+      "published": "2026-12-25T09:00:24+00:00",
+      "link": "https://www.youtube.com/watch?v=W0fDaP9GCe4",
+      "thumbnail": "https://i.ytimg.com/vi/W0fDaP9GCe4/mqdefault.jpg"
+    },
     {
       "id": "qoE2vs4oKZ4",
       "title": "Noxiouz unleashed relentless Uptempo on the BLACK during The Gathering. Relive his Defqon.1 2026 set",
@@ -98,13 +105,6 @@
       "published": "2026-10-31T11:55:33+00:00",
       "link": "https://www.youtube.com/watch?v=inHoNReT4dU",
       "thumbnail": "https://i.ytimg.com/vi/inHoNReT4dU/mqdefault.jpg"
-    },
-    {
-      "id": "xg1I_qDN7cE",
-      "title": "For most, this is just fantasy. But for us, this is reality. #defqon1",
-      "published": "2026-10-30T16:05:16+00:00",
-      "link": "https://www.youtube.com/watch?v=xg1I_qDN7cE",
-      "thumbnail": "https://i.ytimg.com/vi/xg1I_qDN7cE/mqdefault.jpg"
     }
   ]
 }
