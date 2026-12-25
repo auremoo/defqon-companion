@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-24T12:09:33.705Z",
+  "updatedAt": "2026-12-25T11:57:52.335Z",
   "releases": [
+    {
+      "id": "9f953783-d87b-48a5-bc3c-b6d03d6a9950",
+      "title": "A Thousand Stars",
+      "artist": "Shaun Williams",
+      "mix": "Extended Mix",
+      "image": "https://hardstyle.com/track_image/9f953783-d87b-48a5-bc3c-b6d03d6a9950/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/9f953783-d87b-48a5-bc3c-b6d03d6a9950/a-thousand-stars"
+    },
+    {
+      "id": "0fed92b8-2f58-4e64-bb57-b728b58b9df4",
+      "title": "When The Beat Kicks",
+      "artist": "Nik Denton",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/0fed92b8-2f58-4e64-bb57-b728b58b9df4/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/0fed92b8-2f58-4e64-bb57-b728b58b9df4/when-the-beat-kicks"
+    },
+    {
+      "id": "a56fd92c-3a21-4af1-adc9-935a5b16938f",
+      "title": "Double Time Master",
+      "artist": "Stevie Millar",
+      "mix": "Radio Edit",
+      "image": "https://hardstyle.com/track_image/a56fd92c-3a21-4af1-adc9-935a5b16938f/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/a56fd92c-3a21-4af1-adc9-935a5b16938f/double-time-master"
+    },
+    {
+      "id": "2fba8acc-496a-4a9f-9efb-4e82a889b60d",
+      "title": "Double Time Master",
+      "artist": "Stevie Millar",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/2fba8acc-496a-4a9f-9efb-4e82a889b60d/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/2fba8acc-496a-4a9f-9efb-4e82a889b60d/double-time-master"
+    },
+    {
+      "id": "97874a33-7021-4efd-912a-cc29a8b51565",
+      "title": "Motor",
+      "artist": "Type Zero",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/97874a33-7021-4efd-912a-cc29a8b51565/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/97874a33-7021-4efd-912a-cc29a8b51565/motor"
+    },
     {
       "id": "e2cc2240-6b58-466d-9f21-7b311e414c9f",
       "title": "Game Over",
@@ -8,46 +48,6 @@
       "mix": "Original Mix",
       "image": "https://hardstyle.com/track_image/e2cc2240-6b58-466d-9f21-7b311e414c9f/250x250/335",
       "link": "https://hardstyle.com/en/tracks/e2cc2240-6b58-466d-9f21-7b311e414c9f/game-over"
-    },
-    {
-      "id": "ac0b7ce1-8525-4fab-955e-66d151fdc918",
-      "title": "RUN THAT BACK",
-      "artist": "T.M.O.",
-      "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/ac0b7ce1-8525-4fab-955e-66d151fdc918/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/ac0b7ce1-8525-4fab-955e-66d151fdc918/run-that-back"
-    },
-    {
-      "id": "759b2db0-f07f-40e9-87e6-b70f38af9fd1",
-      "title": "ACID BALADE REMIX 2026",
-      "artist": "Complex",
-      "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/759b2db0-f07f-40e9-87e6-b70f38af9fd1/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/759b2db0-f07f-40e9-87e6-b70f38af9fd1/acid-balade-remix-2026"
-    },
-    {
-      "id": "313965f8-ee70-4790-8176-e9af0336b67b",
-      "title": "agony",
-      "artist": "exspesless",
-      "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/313965f8-ee70-4790-8176-e9af0336b67b/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/313965f8-ee70-4790-8176-e9af0336b67b/agony"
-    },
-    {
-      "id": "1e4e6fdf-b5bf-4f82-9f7b-74a435076923",
-      "title": "Visualized Curses",
-      "artist": "ATEBOI",
-      "mix": "Kamikaze Remix",
-      "image": "https://hardstyle.com/track_image/1e4e6fdf-b5bf-4f82-9f7b-74a435076923/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/1e4e6fdf-b5bf-4f82-9f7b-74a435076923/visualized-curses"
-    },
-    {
-      "id": "e59374c6-9f2c-4074-918b-bcbd98a0d42a",
-      "title": "The 8th Realm",
-      "artist": "ATEBOI",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/e59374c6-9f2c-4074-918b-bcbd98a0d42a/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/e59374c6-9f2c-4074-918b-bcbd98a0d42a/the-8th-realm"
     },
     {
       "id": "c5cf52a0-cbf5-4451-be4f-9814ac9966a6",
