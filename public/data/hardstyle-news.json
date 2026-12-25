@@ -1,10 +1,17 @@
 {
-  "updatedAt": "2026-12-24T14:13:50.543Z",
+  "updatedAt": "2026-12-25T14:10:00.032Z",
   "articles": [
+    {
+      "title": "D-Block & S-te-Fan are the REBiRTH Festival 2027 anthem makers",
+      "link": "https://hardstyle.com/en/news/d-block-en-s-te-fan-are-the-rebirth-festival-2027-anthem-makers",
+      "image": "https://hardstyle.com/thumbs/1600x0/@0.5x0.5/gfx/news/dbstf%20rebirth/571498532_18541684120005812_2070235147334230729_n.jpg",
+      "date": "2026-12-25",
+      "category": "news,hardstyle"
+    },
     {
       "title": "Masters of Hardcore unveils the full line-up for the 2027 edition: 'The Masterplan'",
       "link": "https://hardstyle.com/en/news/masters-of-hardcore-unveils-the-full-line-up-for-the-2027-edition-the-masterplan",
-      "image": "https://hardstyle.com/thumbs/1600x0/@0.5x0.5/gfx/news/moh%2027%20lineup/661158027_1418022640366852_4289222876937772610_n.jpg",
+      "image": "https://hardstyle.com/thumbs/600x0/@0.5x0.5/gfx/news/moh%2027%20lineup/661158027_1418022640366852_4289222876937772610_n.jpg",
       "date": "2026-12-17",
       "category": "news,hardcore"
     },
@@ -32,7 +39,7 @@
     {
       "title": "The Nasty Boyz - Angel is back on vinyl: pre-order now!",
       "link": "https://hardstyle.com/en/news/the-nasty-boyz-angel-vinyl-preorder",
-      "image": "https://hardstyle.com/thumbs/600x0/@0.5x0.5/gfx/Tomorrowland_179_Hardstyle_Masterz.png",
+      "image": null,
       "date": "2026-12-01",
       "category": "news,hardstyle"
     },
@@ -63,13 +70,6 @@
       "image": null,
       "date": "2026-11-11",
       "category": "news,hardstyle"
-    },
-    {
-      "title": "Lekkerfaces reaches level maximum with his new album ‘HYPER’",
-      "link": "https://hardstyle.com/en/news/lekkerfaces-reaches-level-maximum-with-his-new-album-hyper",
-      "image": null,
-      "date": "2026-11-10",
-      "category": "news,hardcore"
     }
   ]
 }
