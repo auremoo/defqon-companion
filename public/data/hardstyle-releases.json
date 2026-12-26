@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-25T11:57:52.335Z",
+  "updatedAt": "2026-12-26T11:28:49.450Z",
   "releases": [
+    {
+      "id": "e09ab2fa-ef16-4982-bf89-2c8d3a699f89",
+      "title": "SOHO",
+      "artist": "Edd Croft",
+      "mix": "Radio Edit",
+      "image": "https://hardstyle.com/track_image/e09ab2fa-ef16-4982-bf89-2c8d3a699f89/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/e09ab2fa-ef16-4982-bf89-2c8d3a699f89/soho"
+    },
+    {
+      "id": "576bde32-ff0a-4596-947d-27f1207adea1",
+      "title": "SOHO",
+      "artist": "Edd Croft",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/576bde32-ff0a-4596-947d-27f1207adea1/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/576bde32-ff0a-4596-947d-27f1207adea1/soho"
+    },
     {
       "id": "9f953783-d87b-48a5-bc3c-b6d03d6a9950",
       "title": "A Thousand Stars",
@@ -34,20 +50,12 @@
       "link": "https://hardstyle.com/en/tracks/2fba8acc-496a-4a9f-9efb-4e82a889b60d/double-time-master"
     },
     {
-      "id": "97874a33-7021-4efd-912a-cc29a8b51565",
-      "title": "Motor",
-      "artist": "Type Zero",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/97874a33-7021-4efd-912a-cc29a8b51565/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/97874a33-7021-4efd-912a-cc29a8b51565/motor"
-    },
-    {
-      "id": "e2cc2240-6b58-466d-9f21-7b311e414c9f",
-      "title": "Game Over",
-      "artist": "Blitz",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/e2cc2240-6b58-466d-9f21-7b311e414c9f/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/e2cc2240-6b58-466d-9f21-7b311e414c9f/game-over"
+      "id": "88972641-7f80-434e-a623-a3155336b88f",
+      "title": "Prototypes Records - Best of 2026",
+      "artist": "Various Artists",
+      "mix": "",
+      "image": "https://hardstyle.com/track_image/88972641-7f80-434e-a623-a3155336b88f/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/88972641-7f80-434e-a623-a3155336b88f"
     },
     {
       "id": "c5cf52a0-cbf5-4451-be4f-9814ac9966a6",
@@ -72,14 +80,6 @@
       "mix": "",
       "image": "https://hardstyle.com/track_image/d60630ab-3f6c-477d-bd3b-92188fd7099a/250x250/335",
       "link": "https://hardstyle.com/en/tracks/d60630ab-3f6c-477d-bd3b-92188fd7099a"
-    },
-    {
-      "id": "73c01b30-a25f-4b24-abe4-28cff23acebe",
-      "title": "Destroy Conformity",
-      "artist": "Unexist",
-      "mix": "",
-      "image": "https://hardstyle.com/track_image/73c01b30-a25f-4b24-abe4-28cff23acebe/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/73c01b30-a25f-4b24-abe4-28cff23acebe"
     }
   ]
 }
