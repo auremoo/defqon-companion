@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-27T11:37:12.189Z",
+  "updatedAt": "2026-12-28T13:57:02.744Z",
   "releases": [
+    {
+      "id": "c4131175-f6ed-4d36-8954-415632029b5e",
+      "title": "Hit Reverse",
+      "artist": "Big Ric",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/c4131175-f6ed-4d36-8954-415632029b5e/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/c4131175-f6ed-4d36-8954-415632029b5e/hit-reverse"
+    },
+    {
+      "id": "4db309fe-8e9d-4352-b8be-7181043ba2ae",
+      "title": "Hit Reverse",
+      "artist": "Big Ric",
+      "mix": "Radio Edit",
+      "image": "https://hardstyle.com/track_image/4db309fe-8e9d-4352-b8be-7181043ba2ae/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/4db309fe-8e9d-4352-b8be-7181043ba2ae/hit-reverse"
+    },
+    {
+      "id": "c351d5ab-c69d-4145-8de1-9167d3655f22",
+      "title": "Two The One",
+      "artist": "Double Drums",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/c351d5ab-c69d-4145-8de1-9167d3655f22/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/c351d5ab-c69d-4145-8de1-9167d3655f22/two-the-one"
+    },
+    {
+      "id": "b851ab31-bfe4-4b4d-81fd-74218f534e6b",
+      "title": "No Left Light",
+      "artist": "Double Drums",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/b851ab31-bfe4-4b4d-81fd-74218f534e6b/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/b851ab31-bfe4-4b4d-81fd-74218f534e6b/no-left-light"
+    },
     {
       "id": "e09ab2fa-ef16-4982-bf89-2c8d3a699f89",
       "title": "SOHO",
@@ -18,36 +50,12 @@
       "link": "https://hardstyle.com/en/tracks/576bde32-ff0a-4596-947d-27f1207adea1/soho"
     },
     {
-      "id": "9f953783-d87b-48a5-bc3c-b6d03d6a9950",
-      "title": "A Thousand Stars",
-      "artist": "Shaun Williams",
-      "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/9f953783-d87b-48a5-bc3c-b6d03d6a9950/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/9f953783-d87b-48a5-bc3c-b6d03d6a9950/a-thousand-stars"
-    },
-    {
-      "id": "0fed92b8-2f58-4e64-bb57-b728b58b9df4",
-      "title": "When The Beat Kicks",
-      "artist": "Nik Denton",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/0fed92b8-2f58-4e64-bb57-b728b58b9df4/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/0fed92b8-2f58-4e64-bb57-b728b58b9df4/when-the-beat-kicks"
-    },
-    {
-      "id": "a56fd92c-3a21-4af1-adc9-935a5b16938f",
-      "title": "Double Time Master",
-      "artist": "Stevie Millar",
-      "mix": "Radio Edit",
-      "image": "https://hardstyle.com/track_image/a56fd92c-3a21-4af1-adc9-935a5b16938f/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/a56fd92c-3a21-4af1-adc9-935a5b16938f/double-time-master"
-    },
-    {
-      "id": "2fba8acc-496a-4a9f-9efb-4e82a889b60d",
-      "title": "Double Time Master",
-      "artist": "Stevie Millar",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/2fba8acc-496a-4a9f-9efb-4e82a889b60d/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/2fba8acc-496a-4a9f-9efb-4e82a889b60d/double-time-master"
+      "id": "4a66cc25-d604-4d97-91b0-daf35ec0d39c",
+      "title": "TYRRANT presents TOOLBOX - BEST OF 2026",
+      "artist": "Various Artists",
+      "mix": "",
+      "image": "https://hardstyle.com/track_image/4a66cc25-d604-4d97-91b0-daf35ec0d39c/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/4a66cc25-d604-4d97-91b0-daf35ec0d39c"
     },
     {
       "id": "88972641-7f80-434e-a623-a3155336b88f",
@@ -72,14 +80,6 @@
       "mix": "",
       "image": "https://hardstyle.com/track_image/fd5146f3-0195-412d-9692-2b0664dd1693/250x250/335",
       "link": "https://hardstyle.com/en/tracks/fd5146f3-0195-412d-9692-2b0664dd1693"
-    },
-    {
-      "id": "d60630ab-3f6c-477d-bd3b-92188fd7099a",
-      "title": "TYRRANT presents TOOLBOX - BEST OF 2026",
-      "artist": "Various Artists",
-      "mix": "",
-      "image": "https://hardstyle.com/track_image/d60630ab-3f6c-477d-bd3b-92188fd7099a/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/d60630ab-3f6c-477d-bd3b-92188fd7099a"
     }
   ]
 }
