@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-28T13:57:02.744Z",
+  "updatedAt": "2026-12-29T13:19:54.391Z",
   "releases": [
+    {
+      "id": "3a3ff39c-5588-4bb2-a779-7fca2c0b43ef",
+      "title": "Gun Shy",
+      "artist": "Custo Lopez",
+      "mix": "Fest Mix",
+      "image": "https://hardstyle.com/track_image/3a3ff39c-5588-4bb2-a779-7fca2c0b43ef/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/3a3ff39c-5588-4bb2-a779-7fca2c0b43ef/gun-shy"
+    },
+    {
+      "id": "c2c52156-4f58-42af-9f02-5987e1c57b49",
+      "title": "Gun Shy",
+      "artist": "Custo Lopez",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/c2c52156-4f58-42af-9f02-5987e1c57b49/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/c2c52156-4f58-42af-9f02-5987e1c57b49/gun-shy"
+    },
+    {
+      "id": "3ea98694-bd32-496c-a563-0566cf8e3cef",
+      "title": "Clockwork",
+      "artist": "EFU",
+      "mix": "Radio Edit",
+      "image": "https://hardstyle.com/track_image/3ea98694-bd32-496c-a563-0566cf8e3cef/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/3ea98694-bd32-496c-a563-0566cf8e3cef/clockwork"
+    },
+    {
+      "id": "0c17e957-6d74-433e-9aa4-8aac3ebb5eb1",
+      "title": "Clockwork",
+      "artist": "EFU",
+      "mix": "Extended Mix",
+      "image": "https://hardstyle.com/track_image/0c17e957-6d74-433e-9aa4-8aac3ebb5eb1/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/0c17e957-6d74-433e-9aa4-8aac3ebb5eb1/clockwork"
+    },
     {
       "id": "c4131175-f6ed-4d36-8954-415632029b5e",
       "title": "Hit Reverse",
@@ -16,38 +48,6 @@
       "mix": "Radio Edit",
       "image": "https://hardstyle.com/track_image/4db309fe-8e9d-4352-b8be-7181043ba2ae/250x250/335",
       "link": "https://hardstyle.com/en/tracks/4db309fe-8e9d-4352-b8be-7181043ba2ae/hit-reverse"
-    },
-    {
-      "id": "c351d5ab-c69d-4145-8de1-9167d3655f22",
-      "title": "Two The One",
-      "artist": "Double Drums",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/c351d5ab-c69d-4145-8de1-9167d3655f22/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/c351d5ab-c69d-4145-8de1-9167d3655f22/two-the-one"
-    },
-    {
-      "id": "b851ab31-bfe4-4b4d-81fd-74218f534e6b",
-      "title": "No Left Light",
-      "artist": "Double Drums",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/b851ab31-bfe4-4b4d-81fd-74218f534e6b/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/b851ab31-bfe4-4b4d-81fd-74218f534e6b/no-left-light"
-    },
-    {
-      "id": "e09ab2fa-ef16-4982-bf89-2c8d3a699f89",
-      "title": "SOHO",
-      "artist": "Edd Croft",
-      "mix": "Radio Edit",
-      "image": "https://hardstyle.com/track_image/e09ab2fa-ef16-4982-bf89-2c8d3a699f89/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/e09ab2fa-ef16-4982-bf89-2c8d3a699f89/soho"
-    },
-    {
-      "id": "576bde32-ff0a-4596-947d-27f1207adea1",
-      "title": "SOHO",
-      "artist": "Edd Croft",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/576bde32-ff0a-4596-947d-27f1207adea1/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/576bde32-ff0a-4596-947d-27f1207adea1/soho"
     },
     {
       "id": "4a66cc25-d604-4d97-91b0-daf35ec0d39c",
