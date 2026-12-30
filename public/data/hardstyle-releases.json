@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-29T13:19:54.391Z",
+  "updatedAt": "2026-12-30T12:35:13.925Z",
   "releases": [
+    {
+      "id": "c636b8f2-9874-448b-a47a-aabd43169b7d",
+      "title": "Fault Line",
+      "artist": "Thur",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/c636b8f2-9874-448b-a47a-aabd43169b7d/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/c636b8f2-9874-448b-a47a-aabd43169b7d/fault-line"
+    },
+    {
+      "id": "778ac8c8-0fa1-4261-8ed3-0cfb5f325769",
+      "title": "Make It Fast",
+      "artist": "Reactor DJ Team",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/778ac8c8-0fa1-4261-8ed3-0cfb5f325769/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/778ac8c8-0fa1-4261-8ed3-0cfb5f325769/make-it-fast"
+    },
+    {
+      "id": "032bc43c-c82d-434c-9c42-0544e553a2b9",
+      "title": "Fun Groove",
+      "artist": "Mario PG",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/032bc43c-c82d-434c-9c42-0544e553a2b9/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/032bc43c-c82d-434c-9c42-0544e553a2b9/fun-groove"
+    },
     {
       "id": "3a3ff39c-5588-4bb2-a779-7fca2c0b43ef",
       "title": "Gun Shy",
@@ -24,30 +48,6 @@
       "mix": "Radio Edit",
       "image": "https://hardstyle.com/track_image/3ea98694-bd32-496c-a563-0566cf8e3cef/250x250/335",
       "link": "https://hardstyle.com/en/tracks/3ea98694-bd32-496c-a563-0566cf8e3cef/clockwork"
-    },
-    {
-      "id": "0c17e957-6d74-433e-9aa4-8aac3ebb5eb1",
-      "title": "Clockwork",
-      "artist": "EFU",
-      "mix": "Extended Mix",
-      "image": "https://hardstyle.com/track_image/0c17e957-6d74-433e-9aa4-8aac3ebb5eb1/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/0c17e957-6d74-433e-9aa4-8aac3ebb5eb1/clockwork"
-    },
-    {
-      "id": "c4131175-f6ed-4d36-8954-415632029b5e",
-      "title": "Hit Reverse",
-      "artist": "Big Ric",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/c4131175-f6ed-4d36-8954-415632029b5e/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/c4131175-f6ed-4d36-8954-415632029b5e/hit-reverse"
-    },
-    {
-      "id": "4db309fe-8e9d-4352-b8be-7181043ba2ae",
-      "title": "Hit Reverse",
-      "artist": "Big Ric",
-      "mix": "Radio Edit",
-      "image": "https://hardstyle.com/track_image/4db309fe-8e9d-4352-b8be-7181043ba2ae/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/4db309fe-8e9d-4352-b8be-7181043ba2ae/hit-reverse"
     },
     {
       "id": "4a66cc25-d604-4d97-91b0-daf35ec0d39c",
