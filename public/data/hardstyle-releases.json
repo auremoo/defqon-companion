@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-30T12:35:13.925Z",
+  "updatedAt": "2026-12-31T12:53:37.817Z",
   "releases": [
+    {
+      "id": "4d109a38-e144-4b6b-9edf-59d9c494ca0c",
+      "title": "Say Out Loud",
+      "artist": "Lezd",
+      "mix": "Original Mix",
+      "image": "https://hardstyle.com/track_image/4d109a38-e144-4b6b-9edf-59d9c494ca0c/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/4d109a38-e144-4b6b-9edf-59d9c494ca0c/say-out-loud"
+    },
+    {
+      "id": "7e1d679b-3df1-45eb-ac47-0c0d190de19b",
+      "title": "The Hatred",
+      "artist": "Templifterz",
+      "mix": "",
+      "image": "https://hardstyle.com/track_image/7e1d679b-3df1-45eb-ac47-0c0d190de19b/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/7e1d679b-3df1-45eb-ac47-0c0d190de19b/the-hatred"
+    },
+    {
+      "id": "98bea14d-7da2-4f85-b39b-a0582c658181",
+      "title": "Resurrection (Official FCKNYE Anthem 2026)",
+      "artist": "DRS",
+      "mix": "Extended Mix",
+      "image": "https://hardstyle.com/track_image/98bea14d-7da2-4f85-b39b-a0582c658181/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/98bea14d-7da2-4f85-b39b-a0582c658181/resurrection-official-fcknye-anthem-2026"
+    },
+    {
+      "id": "5a164998-de45-415b-831e-f2401f8da805",
+      "title": "Time Will Tell",
+      "artist": "Tolite",
+      "mix": "Extended Mix",
+      "image": "https://hardstyle.com/track_image/5a164998-de45-415b-831e-f2401f8da805/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/5a164998-de45-415b-831e-f2401f8da805/time-will-tell"
+    },
     {
       "id": "c636b8f2-9874-448b-a47a-aabd43169b7d",
       "title": "Fault Line",
@@ -16,38 +48,6 @@
       "mix": "Original Mix",
       "image": "https://hardstyle.com/track_image/778ac8c8-0fa1-4261-8ed3-0cfb5f325769/250x250/335",
       "link": "https://hardstyle.com/en/tracks/778ac8c8-0fa1-4261-8ed3-0cfb5f325769/make-it-fast"
-    },
-    {
-      "id": "032bc43c-c82d-434c-9c42-0544e553a2b9",
-      "title": "Fun Groove",
-      "artist": "Mario PG",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/032bc43c-c82d-434c-9c42-0544e553a2b9/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/032bc43c-c82d-434c-9c42-0544e553a2b9/fun-groove"
-    },
-    {
-      "id": "3a3ff39c-5588-4bb2-a779-7fca2c0b43ef",
-      "title": "Gun Shy",
-      "artist": "Custo Lopez",
-      "mix": "Fest Mix",
-      "image": "https://hardstyle.com/track_image/3a3ff39c-5588-4bb2-a779-7fca2c0b43ef/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/3a3ff39c-5588-4bb2-a779-7fca2c0b43ef/gun-shy"
-    },
-    {
-      "id": "c2c52156-4f58-42af-9f02-5987e1c57b49",
-      "title": "Gun Shy",
-      "artist": "Custo Lopez",
-      "mix": "Original Mix",
-      "image": "https://hardstyle.com/track_image/c2c52156-4f58-42af-9f02-5987e1c57b49/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/c2c52156-4f58-42af-9f02-5987e1c57b49/gun-shy"
-    },
-    {
-      "id": "3ea98694-bd32-496c-a563-0566cf8e3cef",
-      "title": "Clockwork",
-      "artist": "EFU",
-      "mix": "Radio Edit",
-      "image": "https://hardstyle.com/track_image/3ea98694-bd32-496c-a563-0566cf8e3cef/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/3ea98694-bd32-496c-a563-0566cf8e3cef/clockwork"
     },
     {
       "id": "4a66cc25-d604-4d97-91b0-daf35ec0d39c",
