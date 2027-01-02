@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:26:14.206Z",
+  "updatedAt": "2027-01-02T11:58:09.544Z",
   "tracks": [
     {
       "position": 1,
@@ -12,7 +12,7 @@
       "link": "https://hardstyle.com/en/tracks/a0671a4f-e4a7-442f-8d96-45013b97ded5/ambulance",
       "lastWeek": "1",
       "peak": "1",
-      "weeksOnChart": "1"
+      "weeksOnChart": "2"
     },
     {
       "position": 2,
@@ -25,7 +25,7 @@
       "link": "https://hardstyle.com/en/tracks/29df2ac2-c97e-406d-a777-e43537def9b6/pump-the-horn",
       "lastWeek": "1",
       "peak": "1",
-      "weeksOnChart": "2"
+      "weeksOnChart": "3"
     },
     {
       "position": 3,
@@ -38,7 +38,7 @@
       "link": "https://hardstyle.com/en/tracks/2eff7a2d-f68e-4e7c-a4d2-48097f63b518/oldschool-flow",
       "lastWeek": "3",
       "peak": "3",
-      "weeksOnChart": "2"
+      "weeksOnChart": "3"
     },
     {
       "position": 4,
@@ -51,7 +51,7 @@
       "link": "https://hardstyle.com/en/tracks/bf42155d-df30-4e2e-8ced-3349b7801252/cocaine-mf",
       "lastWeek": "4",
       "peak": "4",
-      "weeksOnChart": "2"
+      "weeksOnChart": "3"
     },
     {
       "position": 5,
@@ -62,7 +62,7 @@
       "label": "TC Records",
       "image": "https://hardstyle.com/track_image/e3dbb11b-5006-4951-a483-51637e62fbc3/250x250/335",
       "link": "https://hardstyle.com/en/tracks/e3dbb11b-5006-4951-a483-51637e62fbc3/primetime",
-      "lastWeek": "14",
+      "lastWeek": "11",
       "peak": "5",
       "weeksOnChart": "1"
     },
@@ -75,7 +75,7 @@
       "label": "Dirty Workz",
       "image": "https://hardstyle.com/track_image/00391cc1-e3a6-4297-9f9e-981eae310221/250x250/335",
       "link": "https://hardstyle.com/en/tracks/00391cc1-e3a6-4297-9f9e-981eae310221/linge-culum",
-      "lastWeek": "23",
+      "lastWeek": "16",
       "peak": "6",
       "weeksOnChart": "1"
     },
@@ -90,23 +90,10 @@
       "link": "https://hardstyle.com/en/tracks/424d32a9-b140-4301-becf-1e58d0608554/what-is-this-called",
       "lastWeek": "2",
       "peak": "1",
-      "weeksOnChart": "5"
+      "weeksOnChart": "6"
     },
     {
       "position": 8,
-      "id": "40d6c91f-745c-4a4e-8290-0394b89175f9",
-      "title": "Losing Gravity",
-      "artist": "Da Tweekaz",
-      "mix": "Extended Mix",
-      "label": "Dirty Workz",
-      "image": "https://hardstyle.com/track_image/40d6c91f-745c-4a4e-8290-0394b89175f9/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/40d6c91f-745c-4a4e-8290-0394b89175f9/losing-gravity",
-      "lastWeek": "2",
-      "peak": "2",
-      "weeksOnChart": "3"
-    },
-    {
-      "position": 9,
       "id": "eea3788c-6b8b-482f-97ac-c0e2a0347b7b",
       "title": "The Third Tale",
       "artist": "Mortis",
@@ -114,12 +101,12 @@
       "label": "Spoontech Records",
       "image": "https://hardstyle.com/track_image/eea3788c-6b8b-482f-97ac-c0e2a0347b7b/250x250/335",
       "link": "https://hardstyle.com/en/tracks/eea3788c-6b8b-482f-97ac-c0e2a0347b7b/the-third-tale",
-      "lastWeek": "9",
-      "peak": "9",
-      "weeksOnChart": "2"
+      "lastWeek": "12",
+      "peak": "8",
+      "weeksOnChart": "3"
     },
     {
-      "position": 10,
+      "position": 9,
       "id": "2cb5cd25-3162-4ab4-943f-02a5dc91422d",
       "title": "Love Is Not Enough",
       "artist": "Project One",
@@ -127,12 +114,12 @@
       "label": "Art Of Creation",
       "image": "https://hardstyle.com/track_image/2cb5cd25-3162-4ab4-943f-02a5dc91422d/250x250/335",
       "link": "https://hardstyle.com/en/tracks/2cb5cd25-3162-4ab4-943f-02a5dc91422d/love-is-not-enough",
-      "lastWeek": "4",
+      "lastWeek": "8",
       "peak": "1",
-      "weeksOnChart": "5"
+      "weeksOnChart": "6"
     },
     {
-      "position": 11,
+      "position": 10,
       "id": "315e14d6-3e69-45e5-a3cc-b5146d00002d",
       "title": "Thunder",
       "artist": "Unresolved",
@@ -141,8 +128,21 @@
       "image": "https://hardstyle.com/track_image/315e14d6-3e69-45e5-a3cc-b5146d00002d/250x250/335",
       "link": "https://hardstyle.com/en/tracks/315e14d6-3e69-45e5-a3cc-b5146d00002d/thunder",
       "lastWeek": "-",
-      "peak": "11",
-      "weeksOnChart": "-"
+      "peak": "10",
+      "weeksOnChart": "1"
+    },
+    {
+      "position": 11,
+      "id": "40d6c91f-745c-4a4e-8290-0394b89175f9",
+      "title": "Losing Gravity",
+      "artist": "Da Tweekaz",
+      "mix": "Extended Mix",
+      "label": "Dirty Workz",
+      "image": "https://hardstyle.com/track_image/40d6c91f-745c-4a4e-8290-0394b89175f9/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/40d6c91f-745c-4a4e-8290-0394b89175f9/losing-gravity",
+      "lastWeek": "6",
+      "peak": "2",
+      "weeksOnChart": "4"
     },
     {
       "position": 12,
@@ -153,9 +153,9 @@
       "label": "Gearbox Digital",
       "image": "https://hardstyle.com/track_image/b7111447-145f-4c24-a273-3170a62cd44e/250x250/335",
       "link": "https://hardstyle.com/en/tracks/b7111447-145f-4c24-a273-3170a62cd44e/memories",
-      "lastWeek": "10",
+      "lastWeek": "9",
       "peak": "9",
-      "weeksOnChart": "2"
+      "weeksOnChart": "3"
     },
     {
       "position": 13,
@@ -166,7 +166,7 @@
       "label": "Spoontech Records",
       "image": "https://hardstyle.com/track_image/5732cf23-e9f4-4142-b6eb-af56ee2ebf62/250x250/335",
       "link": "https://hardstyle.com/en/tracks/5732cf23-e9f4-4142-b6eb-af56ee2ebf62/the-infection",
-      "lastWeek": "-",
+      "lastWeek": "25",
       "peak": "13",
       "weeksOnChart": "1"
     },
@@ -185,6 +185,19 @@
     },
     {
       "position": 15,
+      "id": "b7b46f15-4526-44e7-9f3a-9d489b59b1f4",
+      "title": "Steady & Heavy",
+      "artist": "Radical Redemption",
+      "mix": "Extended Mix",
+      "label": "Q-Dance Records",
+      "image": "https://hardstyle.com/track_image/b7b46f15-4526-44e7-9f3a-9d489b59b1f4/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/b7b46f15-4526-44e7-9f3a-9d489b59b1f4/steady-heavy",
+      "lastWeek": "27",
+      "peak": "15",
+      "weeksOnChart": "2"
+    },
+    {
+      "position": 16,
       "id": "995f155d-202f-4a67-92ef-b44cf7001b94",
       "title": "HARD MUSIC",
       "artist": "Cardination",
@@ -194,10 +207,49 @@
       "link": "https://hardstyle.com/en/tracks/995f155d-202f-4a67-92ef-b44cf7001b94/hard-music",
       "lastWeek": "18",
       "peak": "13",
-      "weeksOnChart": "1"
+      "weeksOnChart": "2"
     },
     {
-      "position": 16,
+      "position": 17,
+      "id": "0df488f5-d353-4b38-9b69-4fc709ed09a7",
+      "title": "Last December",
+      "artist": "Phuture Noize",
+      "mix": "Extended Mix",
+      "label": "Mirror Society",
+      "image": "https://hardstyle.com/track_image/0df488f5-d353-4b38-9b69-4fc709ed09a7/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/0df488f5-d353-4b38-9b69-4fc709ed09a7/last-december",
+      "lastWeek": "14",
+      "peak": "7",
+      "weeksOnChart": "4"
+    },
+    {
+      "position": 18,
+      "id": "774fcf3c-8772-4ec4-a129-c35021fbe28a",
+      "title": "PSYCHEDELICS (REACTIVATED)",
+      "artist": "Mutilator",
+      "mix": "Extended Mix",
+      "label": "Acid Reign",
+      "image": "https://hardstyle.com/track_image/774fcf3c-8772-4ec4-a129-c35021fbe28a/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/774fcf3c-8772-4ec4-a129-c35021fbe28a/psychedelics-reactivated",
+      "lastWeek": "4",
+      "peak": "4",
+      "weeksOnChart": "5"
+    },
+    {
+      "position": 19,
+      "id": "0e9aaf70-33ca-40a2-b108-2a9c4b2338a1",
+      "title": "Milano",
+      "artist": "Devin Wild",
+      "mix": "Extended Mix",
+      "label": "Scantraxx",
+      "image": "https://hardstyle.com/track_image/0e9aaf70-33ca-40a2-b108-2a9c4b2338a1/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/0e9aaf70-33ca-40a2-b108-2a9c4b2338a1/milano",
+      "lastWeek": "26",
+      "peak": "19",
+      "weeksOnChart": "3"
+    },
+    {
+      "position": 20,
       "id": "80b41275-fa61-4edb-aaf1-edad7643a96c",
       "title": "Safe For Now",
       "artist": "Damaxy",
@@ -210,20 +262,7 @@
       "weeksOnChart": "2"
     },
     {
-      "position": 17,
-      "id": "774fcf3c-8772-4ec4-a129-c35021fbe28a",
-      "title": "PSYCHEDELICS (REACTIVATED)",
-      "artist": "Mutilator",
-      "mix": "Extended Mix",
-      "label": "Acid Reign",
-      "image": "https://hardstyle.com/track_image/774fcf3c-8772-4ec4-a129-c35021fbe28a/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/774fcf3c-8772-4ec4-a129-c35021fbe28a/psychedelics-reactivated",
-      "lastWeek": "4",
-      "peak": "4",
-      "weeksOnChart": "4"
-    },
-    {
-      "position": 18,
+      "position": 21,
       "id": "cd9a9de5-1f78-4a34-a7c6-4bab234e40e0",
       "title": "BREAK_THE_MACHINE",
       "artist": "Vasto",
@@ -231,77 +270,25 @@
       "label": "Spoontech Records",
       "image": "https://hardstyle.com/track_image/cd9a9de5-1f78-4a34-a7c6-4bab234e40e0/250x250/335",
       "link": "https://hardstyle.com/en/tracks/cd9a9de5-1f78-4a34-a7c6-4bab234e40e0/break-the-machine",
-      "lastWeek": "-",
+      "lastWeek": "26",
       "peak": "18",
       "weeksOnChart": "1"
-    },
-    {
-      "position": 19,
-      "id": "b7b46f15-4526-44e7-9f3a-9d489b59b1f4",
-      "title": "Steady & Heavy",
-      "artist": "Radical Redemption",
-      "mix": "Extended Mix",
-      "label": "Q-Dance Records",
-      "image": "https://hardstyle.com/track_image/b7b46f15-4526-44e7-9f3a-9d489b59b1f4/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/b7b46f15-4526-44e7-9f3a-9d489b59b1f4/steady-heavy",
-      "lastWeek": "31",
-      "peak": "19",
-      "weeksOnChart": "1"
-    },
-    {
-      "position": 20,
-      "id": "98a400af-ee8e-4618-89b6-cfaad5e5e715",
-      "title": "BLACK_OUT",
-      "artist": "Vasto",
-      "mix": "Original Mix",
-      "label": "Spoontech Records",
-      "image": "https://hardstyle.com/track_image/98a400af-ee8e-4618-89b6-cfaad5e5e715/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/98a400af-ee8e-4618-89b6-cfaad5e5e715/black-out",
-      "lastWeek": "-",
-      "peak": "18",
-      "weeksOnChart": "1"
-    },
-    {
-      "position": 21,
-      "id": "744035da-207d-42c8-a47e-304d97a79a50",
-      "title": "EXECUTED",
-      "artist": "Revelation",
-      "mix": "Extended Mix",
-      "label": "Acid Reign",
-      "image": "https://hardstyle.com/track_image/744035da-207d-42c8-a47e-304d97a79a50/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/744035da-207d-42c8-a47e-304d97a79a50/executed",
-      "lastWeek": "9",
-      "peak": "7",
-      "weeksOnChart": "3"
     },
     {
       "position": 22,
-      "id": "0df488f5-d353-4b38-9b69-4fc709ed09a7",
-      "title": "Last December",
-      "artist": "Phuture Noize",
+      "id": "c4275924-6a28-4b3a-ba64-6adf83db0755",
+      "title": "Warbound Protocol (Bloodline 2027 OST)",
+      "artist": "Unresolved",
       "mix": "Extended Mix",
-      "label": "Mirror Society",
-      "image": "https://hardstyle.com/track_image/0df488f5-d353-4b38-9b69-4fc709ed09a7/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/0df488f5-d353-4b38-9b69-4fc709ed09a7/last-december",
-      "lastWeek": "11",
-      "peak": "7",
-      "weeksOnChart": "3"
+      "label": "RSLVD Recordings",
+      "image": "https://hardstyle.com/track_image/c4275924-6a28-4b3a-ba64-6adf83db0755/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/c4275924-6a28-4b3a-ba64-6adf83db0755/warbound-protocol-bloodline-2027-ost",
+      "lastWeek": "18",
+      "peak": "18",
+      "weeksOnChart": "2"
     },
     {
       "position": 23,
-      "id": "0e9aaf70-33ca-40a2-b108-2a9c4b2338a1",
-      "title": "Milano",
-      "artist": "Devin Wild",
-      "mix": "Extended Mix",
-      "label": "Scantraxx",
-      "image": "https://hardstyle.com/track_image/0e9aaf70-33ca-40a2-b108-2a9c4b2338a1/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/0e9aaf70-33ca-40a2-b108-2a9c4b2338a1/milano",
-      "lastWeek": "25",
-      "peak": "23",
-      "weeksOnChart": "3"
-    },
-    {
-      "position": 24,
       "id": "83863d18-c1d5-4436-b044-8756490d3e07",
       "title": "Promises",
       "artist": "Avi8",
@@ -310,50 +297,24 @@
       "image": "https://hardstyle.com/track_image/83863d18-c1d5-4436-b044-8756490d3e07/250x250/335",
       "link": "https://hardstyle.com/en/tracks/83863d18-c1d5-4436-b044-8756490d3e07/promises",
       "lastWeek": "-",
-      "peak": "24",
+      "peak": "23",
       "weeksOnChart": "-"
     },
     {
+      "position": 24,
+      "id": "ccaac5a8-c5bf-41af-9cf1-b7b5881805f7",
+      "title": "Lose Control (Rock It)",
+      "artist": "Resensed",
+      "mix": "Extended Mix",
+      "label": "Q-dance Presents NEXT",
+      "image": "https://hardstyle.com/track_image/ccaac5a8-c5bf-41af-9cf1-b7b5881805f7/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/ccaac5a8-c5bf-41af-9cf1-b7b5881805f7/lose-control-rock-it",
+      "lastWeek": "39",
+      "peak": "24",
+      "weeksOnChart": "1"
+    },
+    {
       "position": 25,
-      "id": "c4275924-6a28-4b3a-ba64-6adf83db0755",
-      "title": "Warbound Protocol (Bloodline 2027 OST)",
-      "artist": "Unresolved",
-      "mix": "Extended Mix",
-      "label": "RSLVD Recordings",
-      "image": "https://hardstyle.com/track_image/c4275924-6a28-4b3a-ba64-6adf83db0755/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/c4275924-6a28-4b3a-ba64-6adf83db0755/warbound-protocol-bloodline-2027-ost",
-      "lastWeek": "20",
-      "peak": "18",
-      "weeksOnChart": "2"
-    },
-    {
-      "position": 26,
-      "id": "387c771b-c40b-4dd2-a9fd-7d5fe64ff48a",
-      "title": "Fireman",
-      "artist": "The Straikerz",
-      "mix": "Extended Mix",
-      "label": "Defqon.1 Records",
-      "image": "https://hardstyle.com/track_image/387c771b-c40b-4dd2-a9fd-7d5fe64ff48a/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/387c771b-c40b-4dd2-a9fd-7d5fe64ff48a/fireman",
-      "lastWeek": "13",
-      "peak": "7",
-      "weeksOnChart": "4"
-    },
-    {
-      "position": 27,
-      "id": "61cff1c9-7796-4c15-89d0-47d3ffb9c328",
-      "title": "STAB",
-      "artist": "Infliction",
-      "mix": "Original Mix",
-      "label": "Spoontech Records",
-      "image": "https://hardstyle.com/track_image/61cff1c9-7796-4c15-89d0-47d3ffb9c328/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/61cff1c9-7796-4c15-89d0-47d3ffb9c328/stab",
-      "lastWeek": "37",
-      "peak": "25",
-      "weeksOnChart": "2"
-    },
-    {
-      "position": 28,
       "id": "5f862e42-35f8-4347-a61a-b983ac0b01d8",
       "title": "BLOW IT UP (USH Remix)",
       "artist": "Vieze Asbak",
@@ -366,7 +327,72 @@
       "weeksOnChart": "5"
     },
     {
+      "position": 26,
+      "id": "98a400af-ee8e-4618-89b6-cfaad5e5e715",
+      "title": "BLACK_OUT",
+      "artist": "Vasto",
+      "mix": "Original Mix",
+      "label": "Spoontech Records",
+      "image": "https://hardstyle.com/track_image/98a400af-ee8e-4618-89b6-cfaad5e5e715/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/98a400af-ee8e-4618-89b6-cfaad5e5e715/black-out",
+      "lastWeek": "19",
+      "peak": "18",
+      "weeksOnChart": "1"
+    },
+    {
+      "position": 27,
+      "id": "387c771b-c40b-4dd2-a9fd-7d5fe64ff48a",
+      "title": "Fireman",
+      "artist": "The Straikerz",
+      "mix": "Extended Mix",
+      "label": "Defqon.1 Records",
+      "image": "https://hardstyle.com/track_image/387c771b-c40b-4dd2-a9fd-7d5fe64ff48a/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/387c771b-c40b-4dd2-a9fd-7d5fe64ff48a/fireman",
+      "lastWeek": "13",
+      "peak": "7",
+      "weeksOnChart": "5"
+    },
+    {
+      "position": 28,
+      "id": "c1066bcf-6901-4ed0-9a92-a31f3c308cf4",
+      "title": "SLEEP LESS",
+      "artist": "Rebelion",
+      "mix": "Extended Mix",
+      "label": "Acid Reign",
+      "image": "https://hardstyle.com/track_image/c1066bcf-6901-4ed0-9a92-a31f3c308cf4/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/c1066bcf-6901-4ed0-9a92-a31f3c308cf4/sleep-less",
+      "lastWeek": "26",
+      "peak": "4",
+      "weeksOnChart": "6"
+    },
+    {
       "position": 29,
+      "id": "61cff1c9-7796-4c15-89d0-47d3ffb9c328",
+      "title": "STAB",
+      "artist": "Infliction",
+      "mix": "Original Mix",
+      "label": "Spoontech Records",
+      "image": "https://hardstyle.com/track_image/61cff1c9-7796-4c15-89d0-47d3ffb9c328/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/61cff1c9-7796-4c15-89d0-47d3ffb9c328/stab",
+      "lastWeek": "37",
+      "peak": "25",
+      "weeksOnChart": "2"
+    },
+    {
+      "position": 30,
+      "id": "744035da-207d-42c8-a47e-304d97a79a50",
+      "title": "EXECUTED",
+      "artist": "Revelation",
+      "mix": "Extended Mix",
+      "label": "Acid Reign",
+      "image": "https://hardstyle.com/track_image/744035da-207d-42c8-a47e-304d97a79a50/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/744035da-207d-42c8-a47e-304d97a79a50/executed",
+      "lastWeek": "9",
+      "peak": "7",
+      "weeksOnChart": "4"
+    },
+    {
+      "position": 31,
       "id": "5047744b-ea11-46ce-a676-aca41b8461a9",
       "title": "DESTROY THE WORLD",
       "artist": "NIGHTSTALKER",
@@ -376,33 +402,7 @@
       "link": "https://hardstyle.com/en/tracks/5047744b-ea11-46ce-a676-aca41b8461a9/destroy-the-world",
       "lastWeek": "-",
       "peak": "23",
-      "weeksOnChart": "-"
-    },
-    {
-      "position": 30,
-      "id": "ccaac5a8-c5bf-41af-9cf1-b7b5881805f7",
-      "title": "Lose Control (Rock It)",
-      "artist": "Resensed",
-      "mix": "Extended Mix",
-      "label": "Q-dance Presents NEXT",
-      "image": "https://hardstyle.com/track_image/ccaac5a8-c5bf-41af-9cf1-b7b5881805f7/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/ccaac5a8-c5bf-41af-9cf1-b7b5881805f7/lose-control-rock-it",
-      "lastWeek": "39",
-      "peak": "26",
       "weeksOnChart": "1"
-    },
-    {
-      "position": 31,
-      "id": "a78f9347-94bd-46cf-9772-2eb2bc10848f",
-      "title": "EVASIVE",
-      "artist": "Revelation",
-      "mix": "Extended Mix",
-      "label": "Acid Reign",
-      "image": "https://hardstyle.com/track_image/a78f9347-94bd-46cf-9772-2eb2bc10848f/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/a78f9347-94bd-46cf-9772-2eb2bc10848f/evasive",
-      "lastWeek": "17",
-      "peak": "12",
-      "weeksOnChart": "3"
     },
     {
       "position": 32,
@@ -419,6 +419,19 @@
     },
     {
       "position": 33,
+      "id": "9169d907-0128-4919-be2d-dd8fc09ebecb",
+      "title": "FIRE (REACTIVATED)",
+      "artist": "Mutilator",
+      "mix": "Extended Mix",
+      "label": "Acid Reign",
+      "image": "https://hardstyle.com/track_image/9169d907-0128-4919-be2d-dd8fc09ebecb/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/9169d907-0128-4919-be2d-dd8fc09ebecb/fire-reactivated",
+      "lastWeek": "16",
+      "peak": "6",
+      "weeksOnChart": "5"
+    },
+    {
+      "position": 34,
       "id": "2ecf7200-218d-445b-a73a-61e2fd891e4f",
       "title": "WANNA KNOW 3.0",
       "artist": "Revelation",
@@ -431,46 +444,20 @@
       "weeksOnChart": "3"
     },
     {
-      "position": 34,
-      "id": "c1066bcf-6901-4ed0-9a92-a31f3c308cf4",
-      "title": "SLEEP LESS",
-      "artist": "Rebelion",
+      "position": 35,
+      "id": "b1d13f2b-5444-480a-954e-d2530690d448",
+      "title": "MOTHERF#CKER",
+      "artist": "Vieze Asbak",
       "mix": "Extended Mix",
-      "label": "Acid Reign",
-      "image": "https://hardstyle.com/track_image/c1066bcf-6901-4ed0-9a92-a31f3c308cf4/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/c1066bcf-6901-4ed0-9a92-a31f3c308cf4/sleep-less",
-      "lastWeek": "26",
-      "peak": "4",
+      "label": "Unit-13 Industries",
+      "image": "https://hardstyle.com/track_image/b1d13f2b-5444-480a-954e-d2530690d448/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/b1d13f2b-5444-480a-954e-d2530690d448/motherf-cker",
+      "lastWeek": "21",
+      "peak": "6",
       "weeksOnChart": "5"
     },
     {
-      "position": 35,
-      "id": "5ec7cfe4-d153-490a-81ff-a911841c4134",
-      "title": "IN YOUR FACE",
-      "artist": "Revelation",
-      "mix": "Extended Mix",
-      "label": "Acid Reign",
-      "image": "https://hardstyle.com/track_image/5ec7cfe4-d153-490a-81ff-a911841c4134/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/5ec7cfe4-d153-490a-81ff-a911841c4134/in-your-face",
-      "lastWeek": "18",
-      "peak": "11",
-      "weeksOnChart": "3"
-    },
-    {
       "position": 36,
-      "id": "9169d907-0128-4919-be2d-dd8fc09ebecb",
-      "title": "FIRE (REACTIVATED)",
-      "artist": "Mutilator",
-      "mix": "Extended Mix",
-      "label": "Acid Reign",
-      "image": "https://hardstyle.com/track_image/9169d907-0128-4919-be2d-dd8fc09ebecb/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/9169d907-0128-4919-be2d-dd8fc09ebecb/fire-reactivated",
-      "lastWeek": "16",
-      "peak": "6",
-      "weeksOnChart": "4"
-    },
-    {
-      "position": 37,
       "id": "47f85abe-0879-4630-b8f0-ac76df0271c8",
       "title": "Lost",
       "artist": "The Smiler",
@@ -479,8 +466,21 @@
       "image": "https://hardstyle.com/track_image/47f85abe-0879-4630-b8f0-ac76df0271c8/250x250/335",
       "link": "https://hardstyle.com/en/tracks/47f85abe-0879-4630-b8f0-ac76df0271c8/lost",
       "lastWeek": "-",
-      "peak": "37",
-      "weeksOnChart": "-"
+      "peak": "36",
+      "weeksOnChart": "1"
+    },
+    {
+      "position": 37,
+      "id": "a78f9347-94bd-46cf-9772-2eb2bc10848f",
+      "title": "EVASIVE",
+      "artist": "Revelation",
+      "mix": "Extended Mix",
+      "label": "Acid Reign",
+      "image": "https://hardstyle.com/track_image/a78f9347-94bd-46cf-9772-2eb2bc10848f/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/a78f9347-94bd-46cf-9772-2eb2bc10848f/evasive",
+      "lastWeek": "19",
+      "peak": "12",
+      "weeksOnChart": "3"
     },
     {
       "position": 38,
@@ -497,19 +497,6 @@
     },
     {
       "position": 39,
-      "id": "b1d13f2b-5444-480a-954e-d2530690d448",
-      "title": "MOTHERF#CKER",
-      "artist": "Vieze Asbak",
-      "mix": "Extended Mix",
-      "label": "Unit-13 Industries",
-      "image": "https://hardstyle.com/track_image/b1d13f2b-5444-480a-954e-d2530690d448/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/b1d13f2b-5444-480a-954e-d2530690d448/motherf-cker",
-      "lastWeek": "21",
-      "peak": "6",
-      "weeksOnChart": "4"
-    },
-    {
-      "position": 40,
       "id": "9d50ca94-206b-4a02-a956-15607ce54821",
       "title": "Twisted Dreams",
       "artist": "E-Force",
@@ -517,51 +504,12 @@
       "label": "Seven Records",
       "image": "https://hardstyle.com/track_image/9d50ca94-206b-4a02-a956-15607ce54821/250x250/335",
       "link": "https://hardstyle.com/en/tracks/9d50ca94-206b-4a02-a956-15607ce54821/twisted-dreams",
-      "lastWeek": "22",
+      "lastWeek": "21",
       "peak": "21",
       "weeksOnChart": "3"
     },
     {
-      "position": 41,
-      "id": "6ea72cd9-ebfb-4e72-894c-585c2ab86521",
-      "title": "The Raptor",
-      "artist": "Damaxy",
-      "mix": "Extended Mix",
-      "label": "Classified Records",
-      "image": "https://hardstyle.com/track_image/6ea72cd9-ebfb-4e72-894c-585c2ab86521/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/6ea72cd9-ebfb-4e72-894c-585c2ab86521/the-raptor",
-      "lastWeek": "18",
-      "peak": "17",
-      "weeksOnChart": "4"
-    },
-    {
-      "position": 42,
-      "id": "f2202a0a-702f-47ff-9d90-25ddfbd90f16",
-      "title": "In The Deep",
-      "artist": "Keltek",
-      "mix": "Extended Mix",
-      "label": "Scantraxx",
-      "image": "https://hardstyle.com/track_image/f2202a0a-702f-47ff-9d90-25ddfbd90f16/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/f2202a0a-702f-47ff-9d90-25ddfbd90f16/in-the-deep",
-      "lastWeek": "31",
-      "peak": "22",
-      "weeksOnChart": "2"
-    },
-    {
-      "position": 43,
-      "id": "c8c5ddc4-176a-430f-8fd6-e40107b6768d",
-      "title": "Keepin' It Real",
-      "artist": "Deepack",
-      "mix": "Original Mix",
-      "label": "Spoontech Records",
-      "image": "https://hardstyle.com/track_image/c8c5ddc4-176a-430f-8fd6-e40107b6768d/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/c8c5ddc4-176a-430f-8fd6-e40107b6768d/keepin-it-real",
-      "lastWeek": "40",
-      "peak": "39",
-      "weeksOnChart": "2"
-    },
-    {
-      "position": 44,
+      "position": 40,
       "id": "86bf8f36-624f-4272-a9ff-febaa27a4966",
       "title": "Always Us",
       "artist": "Noiseshock",
@@ -574,7 +522,72 @@
       "weeksOnChart": "-"
     },
     {
+      "position": 41,
+      "id": "5ec7cfe4-d153-490a-81ff-a911841c4134",
+      "title": "IN YOUR FACE",
+      "artist": "Revelation",
+      "mix": "Extended Mix",
+      "label": "Acid Reign",
+      "image": "https://hardstyle.com/track_image/5ec7cfe4-d153-490a-81ff-a911841c4134/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/5ec7cfe4-d153-490a-81ff-a911841c4134/in-your-face",
+      "lastWeek": "19",
+      "peak": "11",
+      "weeksOnChart": "4"
+    },
+    {
+      "position": 42,
+      "id": "226e5ac6-6599-438f-81bd-ceb6c20635f5",
+      "title": "BURN THIS SHIT DOWN",
+      "artist": "Kronos",
+      "mix": "Extended Mix",
+      "label": "Kryptonite Records",
+      "image": "https://hardstyle.com/track_image/226e5ac6-6599-438f-81bd-ceb6c20635f5/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/226e5ac6-6599-438f-81bd-ceb6c20635f5/burn-this-shit-down",
+      "lastWeek": "-",
+      "peak": "-",
+      "weeksOnChart": "-"
+    },
+    {
+      "position": 43,
+      "id": "6ea72cd9-ebfb-4e72-894c-585c2ab86521",
+      "title": "The Raptor",
+      "artist": "Damaxy",
+      "mix": "Extended Mix",
+      "label": "Classified Records",
+      "image": "https://hardstyle.com/track_image/6ea72cd9-ebfb-4e72-894c-585c2ab86521/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/6ea72cd9-ebfb-4e72-894c-585c2ab86521/the-raptor",
+      "lastWeek": "18",
+      "peak": "17",
+      "weeksOnChart": "4"
+    },
+    {
+      "position": 44,
+      "id": "f2202a0a-702f-47ff-9d90-25ddfbd90f16",
+      "title": "In The Deep",
+      "artist": "Keltek",
+      "mix": "Extended Mix",
+      "label": "Scantraxx",
+      "image": "https://hardstyle.com/track_image/f2202a0a-702f-47ff-9d90-25ddfbd90f16/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/f2202a0a-702f-47ff-9d90-25ddfbd90f16/in-the-deep",
+      "lastWeek": "30",
+      "peak": "22",
+      "weeksOnChart": "3"
+    },
+    {
       "position": 45,
+      "id": "c8c5ddc4-176a-430f-8fd6-e40107b6768d",
+      "title": "Keepin' It Real",
+      "artist": "Deepack",
+      "mix": "Original Mix",
+      "label": "Spoontech Records",
+      "image": "https://hardstyle.com/track_image/c8c5ddc4-176a-430f-8fd6-e40107b6768d/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/c8c5ddc4-176a-430f-8fd6-e40107b6768d/keepin-it-real",
+      "lastWeek": "39",
+      "peak": "39",
+      "weeksOnChart": "3"
+    },
+    {
+      "position": 46,
       "id": "e8ae34a4-b629-415d-aa18-3d97f8b8d2d7",
       "title": "On & On",
       "artist": "Revizion",
@@ -587,7 +600,20 @@
       "weeksOnChart": "-"
     },
     {
-      "position": 46,
+      "position": 47,
+      "id": "3c9b6e44-d2cf-459a-b3e2-28c9aafe422b",
+      "title": "CYBER_CRIME",
+      "artist": "Vasto",
+      "mix": "Original Mix",
+      "label": "Spoontech Records",
+      "image": "https://hardstyle.com/track_image/3c9b6e44-d2cf-459a-b3e2-28c9aafe422b/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/3c9b6e44-d2cf-459a-b3e2-28c9aafe422b/cyber-crime",
+      "lastWeek": "100",
+      "peak": "47",
+      "weeksOnChart": "1"
+    },
+    {
+      "position": 48,
       "id": "950a9b6a-ff6d-4aef-9924-220b791b4d55",
       "title": "AMPLIFICATION",
       "artist": "Revelation",
@@ -595,12 +621,12 @@
       "label": "Acid Reign",
       "image": "https://hardstyle.com/track_image/950a9b6a-ff6d-4aef-9924-220b791b4d55/250x250/335",
       "link": "https://hardstyle.com/en/tracks/950a9b6a-ff6d-4aef-9924-220b791b4d55/amplification",
-      "lastWeek": "28",
+      "lastWeek": "30",
       "peak": "28",
       "weeksOnChart": "3"
     },
     {
-      "position": 47,
+      "position": 49,
       "id": "7a6f6d05-69b8-4726-aa24-aa3208862c26",
       "title": "BULLYING (Infernal Edit)",
       "artist": "Sanctuary",
@@ -610,33 +636,7 @@
       "link": "https://hardstyle.com/en/tracks/7a6f6d05-69b8-4726-aa24-aa3208862c26/bullying-infernal-edit",
       "lastWeek": "-",
       "peak": "44",
-      "weeksOnChart": "-"
-    },
-    {
-      "position": 48,
-      "id": "19206061-4171-47e2-91ca-ecdd3a5c0adc",
-      "title": "Step Into The Rave",
-      "artist": "Detailed",
-      "mix": "Extended Mix",
-      "label": "Classified Records",
-      "image": "https://hardstyle.com/track_image/19206061-4171-47e2-91ca-ecdd3a5c0adc/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/19206061-4171-47e2-91ca-ecdd3a5c0adc/step-into-the-rave",
-      "lastWeek": "32",
-      "peak": "18",
-      "weeksOnChart": "3"
-    },
-    {
-      "position": 49,
-      "id": "69928881-d07b-4ee5-bd31-3f85d550ea72",
-      "title": "MAKE HER LOSE IT",
-      "artist": "Onyx",
-      "mix": "Extended Mix",
-      "label": "Opacity",
-      "image": "https://hardstyle.com/track_image/69928881-d07b-4ee5-bd31-3f85d550ea72/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/69928881-d07b-4ee5-bd31-3f85d550ea72/make-her-lose-it",
-      "lastWeek": "32",
-      "peak": "32",
-      "weeksOnChart": "2"
+      "weeksOnChart": "1"
     },
     {
       "position": 50,
@@ -647,25 +647,12 @@
       "label": "I AM HARDSTYLE",
       "image": "https://hardstyle.com/track_image/e36a4447-1045-4c3a-b655-724e7a2e4ba3/250x250/335",
       "link": "https://hardstyle.com/en/tracks/e36a4447-1045-4c3a-b655-724e7a2e4ba3/still-nr-1",
-      "lastWeek": "14",
+      "lastWeek": "16",
       "peak": "10",
       "weeksOnChart": "4"
     },
     {
       "position": 51,
-      "id": "25b2e8e6-b408-4dd4-9d49-6d3fa55bef52",
-      "title": "OLDSKOOL",
-      "artist": "Revelation",
-      "mix": "Extended Mix",
-      "label": "Acid Reign",
-      "image": "https://hardstyle.com/track_image/25b2e8e6-b408-4dd4-9d49-6d3fa55bef52/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/25b2e8e6-b408-4dd4-9d49-6d3fa55bef52/oldskool",
-      "lastWeek": "33",
-      "peak": "33",
-      "weeksOnChart": "3"
-    },
-    {
-      "position": 52,
       "id": "ff5f2bdb-f501-4e95-823f-7ff79fce123b",
       "title": "ALONE",
       "artist": "Dejection",
@@ -673,8 +660,21 @@
       "label": "Gearbox Digital",
       "image": "https://hardstyle.com/track_image/ff5f2bdb-f501-4e95-823f-7ff79fce123b/250x250/335",
       "link": "https://hardstyle.com/en/tracks/ff5f2bdb-f501-4e95-823f-7ff79fce123b/alone",
-      "lastWeek": "30",
+      "lastWeek": "31",
       "peak": "21",
+      "weeksOnChart": "4"
+    },
+    {
+      "position": 52,
+      "id": "19206061-4171-47e2-91ca-ecdd3a5c0adc",
+      "title": "Step Into The Rave",
+      "artist": "Detailed",
+      "mix": "Extended Mix",
+      "label": "Classified Records",
+      "image": "https://hardstyle.com/track_image/19206061-4171-47e2-91ca-ecdd3a5c0adc/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/19206061-4171-47e2-91ca-ecdd3a5c0adc/step-into-the-rave",
+      "lastWeek": "32",
+      "peak": "18",
       "weeksOnChart": "4"
     },
     {
@@ -686,25 +686,12 @@
       "label": "Acid Reign",
       "image": "https://hardstyle.com/track_image/63f836f7-55c1-47d8-b4b5-c7dec12749a3/250x250/335",
       "link": "https://hardstyle.com/en/tracks/63f836f7-55c1-47d8-b4b5-c7dec12749a3/kickpong",
-      "lastWeek": "64",
+      "lastWeek": "63",
       "peak": "53",
       "weeksOnChart": "1"
     },
     {
       "position": 54,
-      "id": "15f7f168-6ac6-4902-8362-d4abb17b229e",
-      "title": "Everything Burns",
-      "artist": "Flux Overload",
-      "mix": "Original Mix",
-      "label": "Emergence Records",
-      "image": "https://hardstyle.com/track_image/15f7f168-6ac6-4902-8362-d4abb17b229e/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/15f7f168-6ac6-4902-8362-d4abb17b229e/everything-burns",
-      "lastWeek": "50",
-      "peak": "48",
-      "weeksOnChart": "2"
-    },
-    {
-      "position": 55,
       "id": "70693e25-bdcc-4e81-bd2b-42586ebf20ba",
       "title": "Keep Playing",
       "artist": "Detailed",
@@ -717,20 +704,20 @@
       "weeksOnChart": "3"
     },
     {
-      "position": 56,
-      "id": "2cb278e4-a908-4714-84ef-a690ab0714b7",
-      "title": "ONLY BEEN YOU",
-      "artist": "Sparkz",
-      "mix": "Extended Mix",
-      "label": "Acid Reign",
-      "image": "https://hardstyle.com/track_image/2cb278e4-a908-4714-84ef-a690ab0714b7/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/2cb278e4-a908-4714-84ef-a690ab0714b7/only-been-you",
-      "lastWeek": "54",
-      "peak": "54",
-      "weeksOnChart": "3"
+      "position": 55,
+      "id": "15f7f168-6ac6-4902-8362-d4abb17b229e",
+      "title": "Everything Burns",
+      "artist": "Flux Overload",
+      "mix": "Original Mix",
+      "label": "Emergence Records",
+      "image": "https://hardstyle.com/track_image/15f7f168-6ac6-4902-8362-d4abb17b229e/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/15f7f168-6ac6-4902-8362-d4abb17b229e/everything-burns",
+      "lastWeek": "50",
+      "peak": "48",
+      "weeksOnChart": "2"
     },
     {
-      "position": 57,
+      "position": 56,
       "id": "52fe443c-78cd-46b0-bd4c-4bb32662a35d",
       "title": "We Are Alive",
       "artist": "Jay Reeve",
@@ -738,25 +725,25 @@
       "label": "Dirty Workz",
       "image": "https://hardstyle.com/track_image/52fe443c-78cd-46b0-bd4c-4bb32662a35d/250x250/335",
       "link": "https://hardstyle.com/en/tracks/52fe443c-78cd-46b0-bd4c-4bb32662a35d/we-are-alive",
-      "lastWeek": "50",
+      "lastWeek": "54",
       "peak": "15",
       "weeksOnChart": "5"
     },
     {
-      "position": 58,
-      "id": "435e5e39-9359-4e62-9fb8-09d0bfc047a3",
-      "title": "WATCH ME (Live Edit)",
-      "artist": "Sanctuary",
+      "position": 57,
+      "id": "69928881-d07b-4ee5-bd31-3f85d550ea72",
+      "title": "MAKE HER LOSE IT",
+      "artist": "Onyx",
       "mix": "Extended Mix",
       "label": "Opacity",
-      "image": "https://hardstyle.com/track_image/435e5e39-9359-4e62-9fb8-09d0bfc047a3/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/435e5e39-9359-4e62-9fb8-09d0bfc047a3/watch-me-live-edit",
-      "lastWeek": "-",
-      "peak": "58",
-      "weeksOnChart": "-"
+      "image": "https://hardstyle.com/track_image/69928881-d07b-4ee5-bd31-3f85d550ea72/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/69928881-d07b-4ee5-bd31-3f85d550ea72/make-her-lose-it",
+      "lastWeek": "46",
+      "peak": "32",
+      "weeksOnChart": "2"
     },
     {
-      "position": 59,
+      "position": 58,
       "id": "ee154f4d-da75-4456-8777-612d11755232",
       "title": "RUNNIN'",
       "artist": "Revelation",
@@ -769,6 +756,19 @@
       "weeksOnChart": "5"
     },
     {
+      "position": 59,
+      "id": "8f3718dd-19dd-4b5e-a567-b53952febbd3",
+      "title": "Come As One",
+      "artist": "Brennan Heart",
+      "mix": "",
+      "label": "I AM HARDSTYLE",
+      "image": "https://hardstyle.com/track_image/8f3718dd-19dd-4b5e-a567-b53952febbd3/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/8f3718dd-19dd-4b5e-a567-b53952febbd3/come-as-one",
+      "lastWeek": "69",
+      "peak": "31",
+      "weeksOnChart": "6"
+    },
+    {
       "position": 60,
       "id": "06aa6e53-3a73-44c1-8282-ec90ff85eb2b",
       "title": "The Power Is Ours",
@@ -779,10 +779,23 @@
       "link": "https://hardstyle.com/en/tracks/06aa6e53-3a73-44c1-8282-ec90ff85eb2b/the-power-is-ours",
       "lastWeek": "51",
       "peak": "10",
-      "weeksOnChart": "6"
+      "weeksOnChart": "7"
     },
     {
       "position": 61,
+      "id": "fe620bbc-3b34-4e1f-b626-c14fa447ebd6",
+      "title": "Against The World",
+      "artist": "Rejecta",
+      "mix": "Extended Mix",
+      "label": "Q-Dance Records",
+      "image": "https://hardstyle.com/track_image/fe620bbc-3b34-4e1f-b626-c14fa447ebd6/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/fe620bbc-3b34-4e1f-b626-c14fa447ebd6/against-the-world",
+      "lastWeek": "51",
+      "peak": "19",
+      "weeksOnChart": "6"
+    },
+    {
+      "position": 62,
       "id": "16654384-5d46-4ec4-817d-48056c54f7a5",
       "title": "Up All Night",
       "artist": "Detailed",
@@ -795,30 +808,17 @@
       "weeksOnChart": "3"
     },
     {
-      "position": 62,
-      "id": "8f3718dd-19dd-4b5e-a567-b53952febbd3",
-      "title": "Come As One",
-      "artist": "Brennan Heart",
-      "mix": "",
-      "label": "I AM HARDSTYLE",
-      "image": "https://hardstyle.com/track_image/8f3718dd-19dd-4b5e-a567-b53952febbd3/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/8f3718dd-19dd-4b5e-a567-b53952febbd3/come-as-one",
-      "lastWeek": "69",
-      "peak": "31",
-      "weeksOnChart": "5"
-    },
-    {
       "position": 63,
-      "id": "23cfbd8a-2f6d-4318-9a5d-19983245e1d3",
-      "title": "Expand & Evolve (Spoontech Society 2026 Anthem)",
-      "artist": "Vasto",
-      "mix": "Original Mix",
-      "label": "Spoontech Records",
-      "image": "https://hardstyle.com/track_image/23cfbd8a-2f6d-4318-9a5d-19983245e1d3/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/23cfbd8a-2f6d-4318-9a5d-19983245e1d3/expand-evolve-spoontech-society-2026-anthem",
-      "lastWeek": "19",
-      "peak": "11",
-      "weeksOnChart": "4"
+      "id": "435e5e39-9359-4e62-9fb8-09d0bfc047a3",
+      "title": "WATCH ME (Live Edit)",
+      "artist": "Sanctuary",
+      "mix": "Extended Mix",
+      "label": "Opacity",
+      "image": "https://hardstyle.com/track_image/435e5e39-9359-4e62-9fb8-09d0bfc047a3/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/435e5e39-9359-4e62-9fb8-09d0bfc047a3/watch-me-live-edit",
+      "lastWeek": "-",
+      "peak": "58",
+      "weeksOnChart": "-"
     },
     {
       "position": 64,
@@ -829,12 +829,38 @@
       "label": "Q-Dance Records",
       "image": "https://hardstyle.com/track_image/d5511e11-9f83-469b-a92c-34723d6eb50c/250x250/335",
       "link": "https://hardstyle.com/en/tracks/d5511e11-9f83-469b-a92c-34723d6eb50c/que-rico",
-      "lastWeek": "71",
+      "lastWeek": "75",
       "peak": "1",
-      "weeksOnChart": "10"
+      "weeksOnChart": "11"
     },
     {
       "position": 65,
+      "id": "e716aff2-339a-4662-a5b9-4388fe12db4b",
+      "title": "Showdown",
+      "artist": "D-Charged",
+      "mix": "Extended Mix",
+      "label": "Dirty Workz",
+      "image": "https://hardstyle.com/track_image/e716aff2-339a-4662-a5b9-4388fe12db4b/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/e716aff2-339a-4662-a5b9-4388fe12db4b/showdown",
+      "lastWeek": "44",
+      "peak": "13",
+      "weeksOnChart": "5"
+    },
+    {
+      "position": 66,
+      "id": "23cfbd8a-2f6d-4318-9a5d-19983245e1d3",
+      "title": "Expand & Evolve (Spoontech Society 2026 Anthem)",
+      "artist": "Vasto",
+      "mix": "Original Mix",
+      "label": "Spoontech Records",
+      "image": "https://hardstyle.com/track_image/23cfbd8a-2f6d-4318-9a5d-19983245e1d3/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/23cfbd8a-2f6d-4318-9a5d-19983245e1d3/expand-evolve-spoontech-society-2026-anthem",
+      "lastWeek": "27",
+      "peak": "11",
+      "weeksOnChart": "4"
+    },
+    {
+      "position": 67,
       "id": "546852e1-30cc-4aef-906d-141f2bde907a",
       "title": "Heatwaves",
       "artist": "Invaderz",
@@ -847,98 +873,7 @@
       "weeksOnChart": "4"
     },
     {
-      "position": 66,
-      "id": "fe620bbc-3b34-4e1f-b626-c14fa447ebd6",
-      "title": "Against The World",
-      "artist": "Rejecta",
-      "mix": "Extended Mix",
-      "label": "Q-Dance Records",
-      "image": "https://hardstyle.com/track_image/fe620bbc-3b34-4e1f-b626-c14fa447ebd6/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/fe620bbc-3b34-4e1f-b626-c14fa447ebd6/against-the-world",
-      "lastWeek": "51",
-      "peak": "19",
-      "weeksOnChart": "5"
-    },
-    {
-      "position": 67,
-      "id": "56382ce9-7d89-4623-8ab7-c3a083437892",
-      "title": "Rock the Place",
-      "artist": "The R3belz",
-      "mix": "Extended Mix",
-      "label": "Italian Hardstyle",
-      "image": "https://hardstyle.com/track_image/56382ce9-7d89-4623-8ab7-c3a083437892/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/56382ce9-7d89-4623-8ab7-c3a083437892/rock-the-place",
-      "lastWeek": "-",
-      "peak": "63",
-      "weeksOnChart": "-"
-    },
-    {
       "position": 68,
-      "id": "11293da0-2491-4b68-97c9-7f0f75918a4b",
-      "title": "CONCRETE & PULSE",
-      "artist": "NOCTURNAL",
-      "mix": "Extended Mix",
-      "label": "Unfold Music Records",
-      "image": "https://hardstyle.com/track_image/11293da0-2491-4b68-97c9-7f0f75918a4b/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/11293da0-2491-4b68-97c9-7f0f75918a4b/concrete-pulse",
-      "lastWeek": "62",
-      "peak": "62",
-      "weeksOnChart": "1"
-    },
-    {
-      "position": 69,
-      "id": "40bda8a2-60eb-4b5d-96f8-f01b37a6bad2",
-      "title": "Turn Up The Rave",
-      "artist": "Hysta",
-      "mix": "Extended Mix",
-      "label": "Q-Dance Records",
-      "image": "https://hardstyle.com/track_image/40bda8a2-60eb-4b5d-96f8-f01b37a6bad2/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/40bda8a2-60eb-4b5d-96f8-f01b37a6bad2/turn-up-the-rave",
-      "lastWeek": "39",
-      "peak": "24",
-      "weeksOnChart": "4"
-    },
-    {
-      "position": 70,
-      "id": "0d3fcbb8-adb0-4f0f-95b2-c820b7753160",
-      "title": "LIKE THAT",
-      "artist": "The Purge",
-      "mix": "Extended Mix",
-      "label": "Dirty Workz",
-      "image": "https://hardstyle.com/track_image/0d3fcbb8-adb0-4f0f-95b2-c820b7753160/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/0d3fcbb8-adb0-4f0f-95b2-c820b7753160/like-that",
-      "lastWeek": "57",
-      "peak": "19",
-      "weeksOnChart": "6"
-    },
-    {
-      "position": 71,
-      "id": "21ac0fe8-143b-4776-9622-3bf1ef6d3a6d",
-      "title": "BLACKLISTED",
-      "artist": "Unresolved",
-      "mix": "Extended Mix",
-      "label": "RSLVD Recordings",
-      "image": "https://hardstyle.com/track_image/21ac0fe8-143b-4776-9622-3bf1ef6d3a6d/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/21ac0fe8-143b-4776-9622-3bf1ef6d3a6d/blacklisted",
-      "lastWeek": "33",
-      "peak": "15",
-      "weeksOnChart": "4"
-    },
-    {
-      "position": 72,
-      "id": "e716aff2-339a-4662-a5b9-4388fe12db4b",
-      "title": "Showdown",
-      "artist": "D-Charged",
-      "mix": "Extended Mix",
-      "label": "Dirty Workz",
-      "image": "https://hardstyle.com/track_image/e716aff2-339a-4662-a5b9-4388fe12db4b/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/e716aff2-339a-4662-a5b9-4388fe12db4b/showdown",
-      "lastWeek": "39",
-      "peak": "13",
-      "weeksOnChart": "5"
-    },
-    {
-      "position": 73,
       "id": "3cfd7ab4-75ca-4a99-8e11-8f9a905bf247",
       "title": "Bring It Back",
       "artist": "Detailed",
@@ -951,7 +886,33 @@
       "weeksOnChart": "2"
     },
     {
-      "position": 74,
+      "position": 69,
+      "id": "0d3fcbb8-adb0-4f0f-95b2-c820b7753160",
+      "title": "LIKE THAT",
+      "artist": "The Purge",
+      "mix": "Extended Mix",
+      "label": "Dirty Workz",
+      "image": "https://hardstyle.com/track_image/0d3fcbb8-adb0-4f0f-95b2-c820b7753160/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/0d3fcbb8-adb0-4f0f-95b2-c820b7753160/like-that",
+      "lastWeek": "57",
+      "peak": "19",
+      "weeksOnChart": "6"
+    },
+    {
+      "position": 70,
+      "id": "40bda8a2-60eb-4b5d-96f8-f01b37a6bad2",
+      "title": "Turn Up The Rave",
+      "artist": "Hysta",
+      "mix": "Extended Mix",
+      "label": "Q-Dance Records",
+      "image": "https://hardstyle.com/track_image/40bda8a2-60eb-4b5d-96f8-f01b37a6bad2/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/40bda8a2-60eb-4b5d-96f8-f01b37a6bad2/turn-up-the-rave",
+      "lastWeek": "39",
+      "peak": "24",
+      "weeksOnChart": "4"
+    },
+    {
+      "position": 71,
       "id": "d6403f75-9f9a-4309-911e-113d8afe59da",
       "title": "Forever Gunz",
       "artist": "Gunz For Hire",
@@ -959,12 +920,12 @@
       "label": "Roughstate",
       "image": "https://hardstyle.com/track_image/d6403f75-9f9a-4309-911e-113d8afe59da/250x250/335",
       "link": "https://hardstyle.com/en/tracks/d6403f75-9f9a-4309-911e-113d8afe59da/forever-gunz",
-      "lastWeek": "46",
+      "lastWeek": "51",
       "peak": "11",
-      "weeksOnChart": "5"
+      "weeksOnChart": "6"
     },
     {
-      "position": 75,
+      "position": 72,
       "id": "de021cfb-68dd-4085-afac-4d3a6bab8186",
       "title": "Fallen Soldier",
       "artist": "Detailed",
@@ -972,12 +933,25 @@
       "label": "Classified Records",
       "image": "https://hardstyle.com/track_image/de021cfb-68dd-4085-afac-4d3a6bab8186/250x250/335",
       "link": "https://hardstyle.com/en/tracks/de021cfb-68dd-4085-afac-4d3a6bab8186/fallen-soldier",
-      "lastWeek": "38",
+      "lastWeek": "39",
       "peak": "34",
       "weeksOnChart": "3"
     },
     {
-      "position": 76,
+      "position": 73,
+      "id": "21ac0fe8-143b-4776-9622-3bf1ef6d3a6d",
+      "title": "BLACKLISTED",
+      "artist": "Unresolved",
+      "mix": "Extended Mix",
+      "label": "RSLVD Recordings",
+      "image": "https://hardstyle.com/track_image/21ac0fe8-143b-4776-9622-3bf1ef6d3a6d/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/21ac0fe8-143b-4776-9622-3bf1ef6d3a6d/blacklisted",
+      "lastWeek": "33",
+      "peak": "15",
+      "weeksOnChart": "4"
+    },
+    {
+      "position": 74,
       "id": "e544234a-0208-42b8-bdce-5c6791b19e26",
       "title": "The Rebellion",
       "artist": "Anderex",
@@ -985,25 +959,25 @@
       "label": "Gearbox Digital",
       "image": "https://hardstyle.com/track_image/e544234a-0208-42b8-bdce-5c6791b19e26/250x250/335",
       "link": "https://hardstyle.com/en/tracks/e544234a-0208-42b8-bdce-5c6791b19e26/the-rebellion",
-      "lastWeek": "40",
+      "lastWeek": "45",
       "peak": "1",
       "weeksOnChart": "7"
     },
     {
-      "position": 77,
-      "id": "c0dd4958-188d-4de9-84bc-2382a61f54fe",
-      "title": "BREAK IT",
-      "artist": "Unload",
+      "position": 75,
+      "id": "93b1b59d-5919-4a24-a8a2-495f793be2a5",
+      "title": "F*ck Up The Club",
+      "artist": "Detailed",
       "mix": "Extended Mix",
-      "label": "Acid Reign",
-      "image": "https://hardstyle.com/track_image/c0dd4958-188d-4de9-84bc-2382a61f54fe/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/c0dd4958-188d-4de9-84bc-2382a61f54fe/break-it",
-      "lastWeek": "40",
-      "peak": "29",
-      "weeksOnChart": "3"
+      "label": "Classified Records",
+      "image": "https://hardstyle.com/track_image/93b1b59d-5919-4a24-a8a2-495f793be2a5/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/93b1b59d-5919-4a24-a8a2-495f793be2a5/f-ck-up-the-club",
+      "lastWeek": "64",
+      "peak": "6",
+      "weeksOnChart": "8"
     },
     {
-      "position": 78,
+      "position": 76,
       "id": "048dc075-a15a-4efb-83c1-f74336a8099e",
       "title": "EMERGENCY",
       "artist": "Chapter V",
@@ -1011,9 +985,35 @@
       "label": "Spoontech Records",
       "image": "https://hardstyle.com/track_image/048dc075-a15a-4efb-83c1-f74336a8099e/250x250/335",
       "link": "https://hardstyle.com/en/tracks/048dc075-a15a-4efb-83c1-f74336a8099e/emergency",
-      "lastWeek": "56",
+      "lastWeek": "66",
       "peak": "33",
       "weeksOnChart": "4"
+    },
+    {
+      "position": 77,
+      "id": "3e336efe-80c3-445e-b084-1233f760223d",
+      "title": "Embers",
+      "artist": "D-Block & S-te-Fan",
+      "mix": "Extended Mix",
+      "label": "Defqon.1 Records",
+      "image": "https://hardstyle.com/track_image/3e336efe-80c3-445e-b084-1233f760223d/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/3e336efe-80c3-445e-b084-1233f760223d/embers",
+      "lastWeek": "87",
+      "peak": "1",
+      "weeksOnChart": "12"
+    },
+    {
+      "position": 78,
+      "id": "7c411067-052f-4967-86c4-63f05fa2fe2b",
+      "title": "Scratchmasters",
+      "artist": "The Smiler",
+      "mix": "Original Mix",
+      "label": "Spoontech Records",
+      "image": "https://hardstyle.com/track_image/7c411067-052f-4967-86c4-63f05fa2fe2b/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/7c411067-052f-4967-86c4-63f05fa2fe2b/scratchmasters",
+      "lastWeek": "79",
+      "peak": "3",
+      "weeksOnChart": "7"
     },
     {
       "position": 79,
@@ -1030,58 +1030,6 @@
     },
     {
       "position": 80,
-      "id": "93b1b59d-5919-4a24-a8a2-495f793be2a5",
-      "title": "F*ck Up The Club",
-      "artist": "Detailed",
-      "mix": "Extended Mix",
-      "label": "Classified Records",
-      "image": "https://hardstyle.com/track_image/93b1b59d-5919-4a24-a8a2-495f793be2a5/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/93b1b59d-5919-4a24-a8a2-495f793be2a5/f-ck-up-the-club",
-      "lastWeek": "64",
-      "peak": "6",
-      "weeksOnChart": "8"
-    },
-    {
-      "position": 81,
-      "id": "7c411067-052f-4967-86c4-63f05fa2fe2b",
-      "title": "Scratchmasters",
-      "artist": "The Smiler",
-      "mix": "Original Mix",
-      "label": "Spoontech Records",
-      "image": "https://hardstyle.com/track_image/7c411067-052f-4967-86c4-63f05fa2fe2b/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/7c411067-052f-4967-86c4-63f05fa2fe2b/scratchmasters",
-      "lastWeek": "74",
-      "peak": "3",
-      "weeksOnChart": "7"
-    },
-    {
-      "position": 82,
-      "id": "3e336efe-80c3-445e-b084-1233f760223d",
-      "title": "Embers",
-      "artist": "D-Block & S-te-Fan",
-      "mix": "Extended Mix",
-      "label": "Defqon.1 Records",
-      "image": "https://hardstyle.com/track_image/3e336efe-80c3-445e-b084-1233f760223d/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/3e336efe-80c3-445e-b084-1233f760223d/embers",
-      "lastWeek": "87",
-      "peak": "1",
-      "weeksOnChart": "12"
-    },
-    {
-      "position": 83,
-      "id": "2afcb090-634c-4146-b890-f1bad85a1361",
-      "title": "POISON IN MY BODY",
-      "artist": "Kruelty",
-      "mix": "Extended Mix",
-      "label": "Unit-13 Industries",
-      "image": "https://hardstyle.com/track_image/2afcb090-634c-4146-b890-f1bad85a1361/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/2afcb090-634c-4146-b890-f1bad85a1361/poison-in-my-body",
-      "lastWeek": "44",
-      "peak": "44",
-      "weeksOnChart": "3"
-    },
-    {
-      "position": 84,
       "id": "7381b1a5-5844-41e3-8d9f-afd35f07f12b",
       "title": "DREAMING",
       "artist": "Mutilator",
@@ -1094,20 +1042,7 @@
       "weeksOnChart": "2"
     },
     {
-      "position": 85,
-      "id": "0ccbb514-11bc-48fa-b6b0-cbe92afeb994",
-      "title": "Fake Smile",
-      "artist": "Spitfire",
-      "mix": "Original Mix",
-      "label": "Spacefire Music",
-      "image": "https://hardstyle.com/track_image/0ccbb514-11bc-48fa-b6b0-cbe92afeb994/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/0ccbb514-11bc-48fa-b6b0-cbe92afeb994/fake-smile",
-      "lastWeek": "39",
-      "peak": "36",
-      "weeksOnChart": "3"
-    },
-    {
-      "position": 86,
+      "position": 81,
       "id": "9899c8b9-3461-4edf-83a0-0eb685cd0c5f",
       "title": "KICKPONG",
       "artist": "The Saints",
@@ -1117,10 +1052,10 @@
       "link": "https://hardstyle.com/en/tracks/9899c8b9-3461-4edf-83a0-0eb685cd0c5f/kickpong",
       "lastWeek": "81",
       "peak": "1",
-      "weeksOnChart": "9"
+      "weeksOnChart": "10"
     },
     {
-      "position": 87,
+      "position": 82,
       "id": "2a8ba26b-7ce3-4f50-a991-0fd707084f4c",
       "title": "This Feeling",
       "artist": "Da Tweekaz",
@@ -1128,25 +1063,12 @@
       "label": "Acid Reign",
       "image": "https://hardstyle.com/track_image/2a8ba26b-7ce3-4f50-a991-0fd707084f4c/250x250/335",
       "link": "https://hardstyle.com/en/tracks/2a8ba26b-7ce3-4f50-a991-0fd707084f4c/this-feeling",
-      "lastWeek": "75",
+      "lastWeek": "81",
       "peak": "1",
-      "weeksOnChart": "10"
+      "weeksOnChart": "11"
     },
     {
-      "position": 88,
-      "id": "492882fe-6615-4e60-b390-e4a0f5ae8055",
-      "title": "Fiction Within",
-      "artist": "Ecstatic",
-      "mix": "Extended Mix",
-      "label": "Dirty Workz",
-      "image": "https://hardstyle.com/track_image/492882fe-6615-4e60-b390-e4a0f5ae8055/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/492882fe-6615-4e60-b390-e4a0f5ae8055/fiction-within",
-      "lastWeek": "63",
-      "peak": "13",
-      "weeksOnChart": "7"
-    },
-    {
-      "position": 89,
+      "position": 83,
       "id": "b467175d-91fb-4efd-8f76-63fbd3a5ae5a",
       "title": "Heart Of A Dragon",
       "artist": "Ran-D",
@@ -1154,12 +1076,12 @@
       "label": "Defqon.1 Records",
       "image": "https://hardstyle.com/track_image/b467175d-91fb-4efd-8f76-63fbd3a5ae5a/250x250/335",
       "link": "https://hardstyle.com/en/tracks/b467175d-91fb-4efd-8f76-63fbd3a5ae5a/heart-of-a-dragon",
-      "lastWeek": "86",
+      "lastWeek": "88",
       "peak": "2",
       "weeksOnChart": "11"
     },
     {
-      "position": 90,
+      "position": 84,
       "id": "08ee216d-7cc3-4d38-b4df-8af622679917",
       "title": "POUNDING DANCE MUSIC",
       "artist": "Lowriderz",
@@ -1172,7 +1094,20 @@
       "weeksOnChart": "5"
     },
     {
-      "position": 91,
+      "position": 85,
+      "id": "492882fe-6615-4e60-b390-e4a0f5ae8055",
+      "title": "Fiction Within",
+      "artist": "Ecstatic",
+      "mix": "Extended Mix",
+      "label": "Dirty Workz",
+      "image": "https://hardstyle.com/track_image/492882fe-6615-4e60-b390-e4a0f5ae8055/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/492882fe-6615-4e60-b390-e4a0f5ae8055/fiction-within",
+      "lastWeek": "71",
+      "peak": "13",
+      "weeksOnChart": "7"
+    },
+    {
+      "position": 86,
       "id": "cb8e1696-a402-4e74-b3a0-932c759e74ad",
       "title": "GIVE IT TO ME",
       "artist": "Darren Styles",
@@ -1182,10 +1117,62 @@
       "link": "https://hardstyle.com/en/tracks/cb8e1696-a402-4e74-b3a0-932c759e74ad/give-it-to-me",
       "lastWeek": "85",
       "peak": "3",
+      "weeksOnChart": "10"
+    },
+    {
+      "position": 87,
+      "id": "cfb3d635-26ae-41fa-b60d-72d6ebaa0ed2",
+      "title": "PRAISE THE BASS",
+      "artist": "Mish",
+      "mix": "Extended Mix",
+      "label": "Dirty Workz",
+      "image": "https://hardstyle.com/track_image/cfb3d635-26ae-41fa-b60d-72d6ebaa0ed2/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/cfb3d635-26ae-41fa-b60d-72d6ebaa0ed2/praise-the-bass",
+      "lastWeek": "76",
+      "peak": "6",
+      "weeksOnChart": "7"
+    },
+    {
+      "position": 88,
+      "id": "1c92f9c5-5e3f-456c-86d4-69cd6ff68168",
+      "title": "Bassface",
+      "artist": "So Juice",
+      "mix": "Extended Mix",
+      "label": "Gearbox Digital",
+      "image": "https://hardstyle.com/track_image/1c92f9c5-5e3f-456c-86d4-69cd6ff68168/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/1c92f9c5-5e3f-456c-86d4-69cd6ff68168/bassface",
+      "lastWeek": "92",
+      "peak": "6",
       "weeksOnChart": "9"
     },
     {
-      "position": 92,
+      "position": 89,
+      "id": "2cb278e4-a908-4714-84ef-a690ab0714b7",
+      "title": "ONLY BEEN YOU",
+      "artist": "Sparkz",
+      "mix": "Extended Mix",
+      "label": "Acid Reign",
+      "image": "https://hardstyle.com/track_image/2cb278e4-a908-4714-84ef-a690ab0714b7/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/2cb278e4-a908-4714-84ef-a690ab0714b7/only-been-you",
+      "lastWeek": "54",
+      "peak": "54",
+      "weeksOnChart": "3"
+    },
+    {
+      "position": 90,
+      "id": "25b2e8e6-b408-4dd4-9d49-6d3fa55bef52",
+      "title": "OLDSKOOL",
+      "artist": "Revelation",
+      "mix": "Extended Mix",
+      "label": "Acid Reign",
+      "image": "https://hardstyle.com/track_image/25b2e8e6-b408-4dd4-9d49-6d3fa55bef52/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/25b2e8e6-b408-4dd4-9d49-6d3fa55bef52/oldskool",
+      "lastWeek": "42",
+      "peak": "33",
+      "weeksOnChart": "3"
+    },
+    {
+      "position": 91,
       "id": "62812ae9-efaa-4c1f-8848-5a783f9aa570",
       "title": "Dragostea din tei (The Saints Remix)",
       "artist": "O-zone",
@@ -1198,7 +1185,33 @@
       "weeksOnChart": "13"
     },
     {
+      "position": 92,
+      "id": "548cf4c2-e05f-4cce-95f4-c146e6697da9",
+      "title": "Dance Again",
+      "artist": "Rejecta",
+      "mix": "Extended Mix",
+      "label": "Q-Dance Records",
+      "image": "https://hardstyle.com/track_image/548cf4c2-e05f-4cce-95f4-c146e6697da9/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/548cf4c2-e05f-4cce-95f4-c146e6697da9/dance-again",
+      "lastWeek": "91",
+      "peak": "13",
+      "weeksOnChart": "9"
+    },
+    {
       "position": 93,
+      "id": "4d0c3b23-3034-450f-9044-cd82618bebd1",
+      "title": "LADY",
+      "artist": "D-Sturb",
+      "mix": "Extended Mix",
+      "label": "Q-Dance Records",
+      "image": "https://hardstyle.com/track_image/4d0c3b23-3034-450f-9044-cd82618bebd1/250x250/335",
+      "link": "https://hardstyle.com/en/tracks/4d0c3b23-3034-450f-9044-cd82618bebd1/lady",
+      "lastWeek": "-",
+      "peak": "2",
+      "weeksOnChart": "10"
+    },
+    {
+      "position": 94,
       "id": "e8abde6a-8b6f-4067-ad53-b31072762e9b",
       "title": "Resurrexion",
       "artist": "Radical Redemption",
@@ -1211,7 +1224,7 @@
       "weeksOnChart": "3"
     },
     {
-      "position": 94,
+      "position": 95,
       "id": "ea1d2d9f-3bef-4b0c-b9a2-9faef80e2ed3",
       "title": "Modulated Mayhem",
       "artist": "Radical Redemption",
@@ -1224,7 +1237,7 @@
       "weeksOnChart": "2"
     },
     {
-      "position": 95,
+      "position": 96,
       "id": "f0dcf329-e472-4437-be4d-dee8b858714f",
       "title": "Turn it Up",
       "artist": "Radical Redemption",
@@ -1237,7 +1250,7 @@
       "weeksOnChart": "2"
     },
     {
-      "position": 96,
+      "position": 97,
       "id": "e64d96a4-ecda-4d11-95bd-2c1e5ad9e7b8",
       "title": "Steady & Heavy",
       "artist": "Radical Redemption",
@@ -1250,7 +1263,7 @@
       "weeksOnChart": "2"
     },
     {
-      "position": 97,
+      "position": 98,
       "id": "a6b89af0-9364-4e98-9b84-42f9b345e053",
       "title": "I'm the Creator",
       "artist": "Minus Militia",
@@ -1263,7 +1276,7 @@
       "weeksOnChart": "1"
     },
     {
-      "position": 98,
+      "position": 99,
       "id": "8a87f2db-9b3d-4f91-9408-895265afe1af",
       "title": "Spiegel Aan De Wand",
       "artist": "Radical Redemption",
@@ -1276,7 +1289,7 @@
       "weeksOnChart": "1"
     },
     {
-      "position": 99,
+      "position": 100,
       "id": "6b8273cb-94c8-4bc6-95d6-c729d199f8d4",
       "title": "Renegade Master",
       "artist": "Radical Redemption",
@@ -1287,19 +1300,6 @@
       "lastWeek": "-",
       "peak": "83",
       "weeksOnChart": "1"
-    },
-    {
-      "position": 100,
-      "id": "f783bd56-d244-49e4-b29a-f67d4e2773dd",
-      "title": "The Dadical Cheer",
-      "artist": "Radical Redemption",
-      "mix": "",
-      "label": "Redemption Records",
-      "image": "https://hardstyle.com/track_image/f783bd56-d244-49e4-b29a-f67d4e2773dd/250x250/335",
-      "link": "https://hardstyle.com/en/tracks/f783bd56-d244-49e4-b29a-f67d4e2773dd/the-dadical-cheer",
-      "lastWeek": "-",
-      "peak": "84",
-      "weeksOnChart": "-"
     }
   ]
 }
